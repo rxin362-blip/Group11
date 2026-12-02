@@ -57,7 +57,7 @@ body {
     padding: 8px 0;
     min-width: 150px;
     margin-top: 10px;
-    z-index: 1050;
+    z-index: 10000;
     opacity: 0;
     visibility: hidden;
 }
@@ -155,4 +155,23 @@ body {
     background: #ffffff1a;
     border-color: #fbbf24;
     color: #fbbf24;
+}
+
+footer a:hover {
+    color: var(--bs-warning, #ffc107) !important;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+footer {
+    background-color: #121212; /* Your custom dark background */
+    color: #f8f9fa;
+}
+
+footer .card {
+    background-color: transparent;
+    color: inherit;
+}
+
+footer hr {
+    border-color: rgba(255, 255, 255, 0.2);
 }
