@@ -1,16 +1,7 @@
-/* Palette (taken from navbar-and-footer.css)
-   --teal:       #123233  navbar / surface
-   --ink:        #080c14  darkest background
-   --gold:       #fbbf24  accent / headings
-   --gold-btn:   #F99E23  buttons
-   --text:       #cbd5e1  body text
-   --muted:      #94a3b8  secondary text
-   --line:       #fbbf2440 borders
-*/
 
 body {
   font-family: 'Kantumruy Pro', 'Noto Sans', sans-serif;
-  background-color: #080c14;
+  /* background-color: #080c14; */
   color: #cbd5e1;
   line-height: 1.8;
 }
@@ -274,7 +265,7 @@ html {
 }
 
 .member h6 {
-  color: #ffffff;
+  color: black;
 }
 
 .avatar {
@@ -293,7 +284,7 @@ html {
 }
 
 .member small {
-  color: #94a3b8;
+  color: black;
 }
 
 /* CTA */
