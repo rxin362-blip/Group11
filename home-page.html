@@ -22,7 +22,7 @@
 
 <body>
 
-    <nav class="navbar  lg:navbar-expand navbar-custom position-sticky">
+    <nav class="navbar  lg:navbar-expand navbar-custom sticky-top">
         <div class="container">
             <a class="navbar-brand" href="#">
                 <div class="d-flex flex-column">
@@ -49,11 +49,11 @@
                 <div class="drawer-body mb-2 md:mb-0">
                     <ul class="nav navbar-nav mx-auto">
                         <li class="nav-item">
-                            <a class="nav-link nav-link-custom " aria-current="page" href="home-page.html">ទំព័រដើម</a>
+                            <a class="nav-link nav-link-custom active" aria-current="page" href="home-page.html">ទំព័រដើម</a>
                         </li>
 
                         <li class="nav-item dropdown">
-                            <a class="nav-link nav-link-custom active dropdown-toggle" href="menu.html"
+                            <a class="nav-link nav-link-custom  dropdown-toggle" href="menu.html"
                                 id="menuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                                 បញ្ជីមុខម្ហូប
                             </a>
@@ -103,77 +103,82 @@
 
     <section class="hero-section">
         <div class="container">
-            <div class="hero-card text-center">
+            <div class="bg-blur">
+                <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+                    <div class="position-relative rounded-5 overflow-hidden">
 
-                <div class="hero-badge">
-                    <span>🍴</span>
-                    <span>បទពិសោធន៍ម្ហូបឆ្ងាញ់ៗ</span>
-                </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active" data-bs-interval="2000">
+                                <div class="slide-card">
+                                    <img src="assets/images/soup/សម្លរកកូរ.jpg"
+                                        class="d-block w-100 h-100 object-fit-cover" alt="សម្លរកកូរ">
+                                </div>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="2000">
+                                <div class="slide-card">
+                                    <img src="assets/images/fried/បង្គារបំពង.jpg"
+                                        class="d-block w-100 h-100 object-fit-cover" alt="បង្គារបំពង">
+                                </div>
+                            </div>
+                            <div class="carousel-item" data-bs-interval="2000">
+                                <div class="slide-card">
+                                    <img src="assets/images/dessert/1.jpg" class="d-block w-100 h-100 object-fit-cover"
+                                        alt="បង្អែម">
+                                </div>
+                            </div>
+                        </div>
 
-                <h1 class="hero-title">
-                    សូមស្វាគមន៍មកកាន់<br>
-                    <span class="highlight">ភោជនីយដ្ឋាន រសជាតិខ្មែរ</span>
-                </h1>
+                        <div class="hero-overlay">
+                            <div class="hero-card text-center">
+                                <div class="hero-badge">
+                                    <span>🍴</span>
+                                    <span>បទពិសោធន៍ម្ហូបឆ្ងាញ់ៗ</span>
+                                </div>
 
-                <p class="hero-subtitle">
-                    រសជាតិដើមដ៏ឆ្ងាញ់ពិសារ ផ្សំឡើងពីគ្រឿងទេសប្រពៃណីខ្មែរ និងអនាម័យខ្ពស់បំផុតជូនអតិថិជន។
-                </p>
+                                <h1 class="hero-title">
+                                    សូមស្វាគមន៍មកកាន់<br>
+                                    <span class="highlight">ភោជនីយដ្ឋាន រសជាតិខ្មែរ</span>
+                                </h1>
 
-                <div class="d-flex align-items-center justify-content-center gap-3">
-                    <a href="menu.html" class="btn btn-hero-primary">
-                        <span>កម្មង់អាហារឥឡូវនេះ</span>
-                    </a>
-                    <a href="reservation.html" class="btn btn-hero-secondary">
-                        <i class="bi bi-calendar-event"></i>
-                        <span>កក់តុជាមុន</span>
-                    </a>
+                                <p class="hero-subtitle">
+                                    រសជាតិដើមដ៏ឆ្ងាញ់ពិសារ ផ្សំឡើងពីគ្រឿងទេសប្រពៃណីខ្មែរ និងអនាម័យខ្ពស់បំផុតជូនអតិថិជន។
+                                </p>
+
+                                <div class="d-flex align-items-center justify-content-center gap-3 flex-wrap">
+                                    <a href="menu.html" class="btn btn-hero-primary">
+                                        <span>កម្មង់អាហារឥឡូវនេះ</span>
+                                    </a>
+                                    <a href="reservation.html" class="btn btn-hero-secondary">
+                                        <i class="bi bi-calendar-event"></i>
+                                        <span>កក់តុជាមុន</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mt-3">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        </div>
+                        <button class="btn-icon btn-sm carousel-control-play-pause" type="button"
+                            data-bs-target="#carouselExampleInterval" aria-label="Pause" data-bs-pause-label="Pause"
+                            data-bs-play-label="Play">
+                            <span class="carousel-icon-pause" aria-hidden="true"></span>
+                            <span class="carousel-icon-play" aria-hidden="true"></span>
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="slide">
-        <div class="container">
-            <div id="carouselExampleInterval" class="carousel slide" data-bs-autoplay="true">
-                <div class="carousel-inner rounded-5">
-                    <div class="carousel-item active" data-bs-interval="2000">
-                        <div class="slide-card">
-                            <img src="assets/images/soup/សម្លរកកូរ.jpg" class="d-block w-100 h-100 object-fit-cover"
-                                alt="សម្លរកកូរ">
-                        </div>
-                    </div>
-                    <div class="carousel-item" data-bs-interval="2000">
-                        <div class="slide-card">
-                            <img src="assets/images/fried/បង្គារបំពង.jpg" class="d-block w-100 h-100 object-fit-cover"
-                                alt="បង្គារបំពង">
-                        </div>
-                    </div>
-                    <div class="carousel-item" data-bs-interval="2000">
-                        <div class="slide-card">
-                            <img src="assets/images/dessert/1.jpg" class="d-block w-100 h-100 object-fit-cover"
-                                alt="បង្អែម">
-                        </div>
-                    </div>
-                </div>
-                <div class="d-flex justify-content-between align-items-center mt-3">
-                    <div class="carousel-indicators">
-                        <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="0"
-                            class="active" aria-current="true" aria-label="Slide 1"></button>
-                        <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="1"
-                            aria-label="Slide 2"></button>
-                        <button type="button" data-bs-target="#carouselExampleInterval" data-bs-slide-to="2"
-                            aria-label="Slide 3"></button>
-                    </div>
-                    <button class="btn-icon btn-sm carousel-control-play-pause" type="button"
-                        data-bs-target="#carouselExampleInterval" aria-label="Pause" data-bs-pause-label="Pause"
-                        data-bs-play-label="Play">
-                        <span class="carousel-icon-pause" aria-hidden="true"></span>
-                        <span class="carousel-icon-play" aria-hidden="true"></span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <section class="gallery py-5">
         <div class="container">
@@ -229,12 +234,12 @@
     </section>
 
 
-    <footer class="py-5" data-bs-theme="light">
+    <footer class="py-5" data-bs-theme="dark">
         <hr>
         <div class="container">
             <div class="row">
                 <div class="col-3">
-                    <div class="card border-0">
+                    <div class="card border-0 bg-transparent">
                         <div class="card-title">រសជាតិខ្មែរ</div>
                         <div class="icon">
                             <i class="bi bi-facebook"></i>
@@ -245,7 +250,7 @@
                     </div>
                 </div>
                 <div class="col-3">
-                    <div class="card border-0">
+                    <div class="card border-0 bg-transparent">
                         <div class="card-title">ទំព័រដើម</div>
                         <div class="card-title">បញ្ជីរមុខម្ហូប</div>
                         <div class="card-title">ការវាយតម្លៃ</div>
@@ -253,7 +258,7 @@
                     </div>
                 </div>
                 <div class="col-3">
-                    <div class="card border-0">
+                    <div class="card border-0 bg-transparent">
                         <div class="card-title">ទំនាក់ទំនងតាមរយៈ</div>
                         <div class="card-title">+11 111 111</div>
                         <div class="card-title">+22 222 222</div>
@@ -261,7 +266,7 @@
                     </div>
                 </div>
                 <div class="col-3">
-                    <div class="card border-0">
+                    <div class="card border-0 bg-transparent">
                         <div class="card-title">ស្វែងរកយើង</div>
                         <div class="card-title">ផ្ទះលេខ៣៨​ ផ្លូវលេខ២៤​ ខណ្ឌទួលគោក​​ រាជធានីភ្នំពេញ</div>
                     </div>
