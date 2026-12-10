@@ -1,14 +1,18 @@
-
 html {
   scrollbar-gutter: auto !important;
 }
 
-
 body {
-  background-color: hsl(0, 4%, 81%);
   font-family: 'Kantumruy Pro', sans-serif;
-  color: #e0e0e0;
+  background: linear-gradient(135deg, #ecfdf5 0%, #f8fafc 50%, #fefce8 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 24px 16px;
+  color: #1f2937;
 }
+
 
 .login {
   margin-top: 60px;
@@ -103,7 +107,7 @@ body {
 
 .reservation {
   width: 100%;
-  
+
 }
 
 .reservation .container {
@@ -122,16 +126,19 @@ body {
   font-weight: 700;
   margin-top: 20px;
 }
+
 .reservation .title {
   color: #232528;
   font-size: 0.9rem;
   margin-bottom: 10px;
 }
-.reservation .card{
+
+.reservation .card {
   background-color: #fff;
   padding: 20px;
   border: 1px solid beige;
 }
+
 .reservation .form-label {
   font-size: 13px;
   font-weight: 700;
@@ -151,32 +158,348 @@ body {
   color: #fff;
   border-radius: 10px;
   padding: 10px 17px;
-  
-  
+
+
 }
 
 .reservation .btn-confirm:hover {
   background: #0b9e6d;
   color: #fff
 }
-.card-info{
+
+.card-info {
   padding: 50px 0;
-  
+
 }
-.header-info{
+
+.header-info {
   color: #eab308;
 }
 
 
-/*  Cart  */
 
-.dialog-header{
-  display: block !important;
-  text-align: center !important;
+
+
+.order-drawer {
+  width: 100%;
+  max-width: 450px;
+  background: #ffffff;
+  border-radius: 22px;
+  box-shadow: 0 12px 35px rgba(16, 185, 129, 0.08), 0 4px 15px rgba(0, 0, 0, 0.04);
+  border: 1px solid #d1fae5;
+  overflow: hidden;
 }
-.dialog-text{
-  font-size: 14px !important;
-} 
-.dialog-title{
-  font-size: 30px !important;
+
+.drawer-header {
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+  color: #ffffff;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.btn-close-custom {
+  width: 30px;
+  height: 30px;
+  background-color: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.drawer-body {
+  padding: 22px 24px 24px;
+}
+
+.form-select-custom {
+  border-radius: 12px;
+  border: 1.5px solid #e5e7eb;
+  background-color: #f9fafb;
+  padding: 10px 14px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.food-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  margin-bottom: 12px;
+  background-color: #f8fafc;
+  border: 1px solid #f1f5f9;
+  border-radius: 14px;
+}
+
+.food-img {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.qty-static {
+  display: inline-flex;
+  align-items: center;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 4px 10px;
+  gap: 10px;
+  user-select: none;
+  color: #475569;
+  font-weight: 700;
+}
+
+.total-box {
+  background: linear-gradient(135deg, #ecfdf5 0%, #fefce8 100%);
+  border: 1.5px solid #a7f3d0;
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin: 18px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Pure CSS Radio Toggle */
+.pay-card {
+  border: 1.5px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 14px 10px;
+  cursor: pointer;
+  text-align: center;
+  background: #ffffff;
+  transition: all 0.2s ease;
+  display: block;
+  position: relative;
+  height: 100%;
+}
+
+.pay-icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 8px;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.icon-cash {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.icon-khqr {
+  background-color: #fee2e2;
+  color: #dc2626;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.check-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-size: 12px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.payment-wrapper:has(#payCash:checked) label[for="payCash"] {
+  border-color: #16a34a;
+  background-color: #f0fdf4;
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.1);
+}
+
+.payment-wrapper:has(#payCash:checked) label[for="payCash"] .check-badge {
+  display: flex;
+}
+
+.payment-wrapper:has(#payKhqr:checked) label[for="payKhqr"] {
+  border-color: #e1232e;
+  background-color: #fef2f2;
+  box-shadow: 0 4px 12px rgba(225, 35, 46, 0.1);
+}
+
+.payment-wrapper:has(#payKhqr:checked) label[for="payKhqr"] .check-badge {
+  display: flex;
+  background-color: #e1232e;
+}
+
+.payment-wrapper #cashSection,
+.payment-wrapper #khqrSection {
+  display: none;
+}
+
+.payment-wrapper:has(#payCash:checked) #cashSection {
+  display: block;
+}
+
+.payment-wrapper:has(#payKhqr:checked) #khqrSection {
+  display: block;
+}
+
+/* Cash Input */
+.cash-box {
+  background-color: #f0fdf4;
+  border: 1.5px solid #bbf7d0;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.cash-input-group {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1.5px solid #16a34a;
+  border-radius: 12px;
+  padding: 8px 14px;
+}
+
+.cash-input-group input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: right;
+  color: #15803d;
+  background: transparent;
+}
+
+/* KHQR Card */
+.khqr-card {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #fecaca;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(225, 35, 46, 0.08);
+}
+
+.khqr-header {
+  background-color: #e1232e;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 1.5px;
+  padding: 12px 20px;
+  position: relative;
+  text-align: center;
+}
+
+.khqr-corner {
+  position: absolute;
+  right: 0;
+  bottom: -18px;
+  width: 24px;
+  height: 18px;
+  background-color: #e1232e;
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+
+.khqr-merchant-info {
+  padding: 18px 20px 14px;
+  text-align: left;
+  border-bottom: 1.5px dashed #cbd5e1;
+}
+
+.qr-wrapper {
+  position: relative;
+  display: inline-block;
+  padding: 10px;
+  background: #ffffff;
+}
+
+.qr-center-riel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 38px;
+  height: 38px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.qr-center-riel span {
+  width: 30px;
+  height: 30px;
+  background-color: #111827;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.btn-confirm {
+  background: linear-gradient(135deg, #059669 0%, #16a34a 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  padding: 14px;
+  font-weight: 700;
+  font-size: 16px;
+  width: 100%;
+  box-shadow: 0 6px 16px rgba(22, 163, 74, 0.25);
+  cursor: pointer;
+}
+
+.receipt-divider {
+  border-top: 2px dashed #cbd5e1;
+  margin: 14px 0;
+}
+
+/* Native <dialog> sizing for Bootstrap v6 */
+dialog.receipt-dialog {
+  max-width: 440px;
+  width: calc(100% - 32px);
+  border: none;
+  border-radius: 20px;
+  padding: 0;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+  margin: auto;
+}
+
+@media print {
+  body> :not(dialog[open]) {
+    display: none !important;
+  }
+
+  dialog.receipt-dialog[open] {
+    position: static;
+    box-shadow: none;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .no-print {
+    display: none !important;
+  }
 }
