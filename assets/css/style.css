@@ -6,10 +6,10 @@ body {
   font-family: 'Kantumruy Pro', sans-serif;
   background: linear-gradient(135deg, #ecfdf5 0%, #f8fafc 50%, #fefce8 100%);
   min-height: 100vh;
+  margin: 0;
   display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  padding: 24px 16px;
+  justify-content: flex-end;
+
   color: #1f2937;
 }
 
@@ -180,16 +180,29 @@ body {
 
 
 
-.order-drawer {
+
+
+
+/* Right-Side Drawer Wrapper */
+.app-wrapper {
   width: 100%;
-  max-width: 450px;
-  background: #ffffff;
-  border-radius: 22px;
-  box-shadow: 0 12px 35px rgba(16, 185, 129, 0.08), 0 4px 15px rgba(0, 0, 0, 0.04);
-  border: 1px solid #d1fae5;
-  overflow: hidden;
+  max-width: 440px;
+  min-height: 100vh;
+  display: flex;
 }
 
+/* Full-Height Right Drawer Card */
+.order-drawer {
+  width: 100%;
+  min-height: 100vh;
+  background: #ffffff;
+  border-left: 1px solid #d1fae5;
+  box-shadow: -10px 0 35px rgba(16, 185, 129, 0.08), -4px 0 15px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Soft Colored Header */
 .drawer-header {
   background: linear-gradient(135deg, #059669 0%, #10b981 100%);
   color: #ffffff;
@@ -197,11 +210,14 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 .btn-close-custom {
-  width: 30px;
-  height: 30px;
+  width: 32px;
+  height: 32px;
   background-color: rgba(255, 255, 255, 0.22);
   color: #ffffff;
   border: none;
@@ -209,15 +225,33 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 18px;
+  font-size: 20px;
   line-height: 1;
-  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.btn-close-custom:hover {
+  background-color: rgba(255, 255, 255, 0.35);
+  color: #ffffff;
 }
 
 .drawer-body {
-  padding: 22px 24px 24px;
+  padding: 22px 24px;
+  flex: 1;
 }
 
+/* Sticky Bottom Checkout Bar */
+.drawer-footer {
+  padding: 16px 24px 20px;
+  background-color: #ffffff;
+  border-top: 1px solid #f1f5f9;
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+}
+
+/* Order Type Select */
 .form-select-custom {
   border-radius: 12px;
   border: 1.5px solid #e5e7eb;
@@ -227,6 +261,13 @@ body {
   color: #1f2937;
 }
 
+.form-select-custom:focus {
+  border-color: #10b981;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.12);
+}
+
+/* Food Item Row */
 .food-item {
   display: flex;
   align-items: center;
@@ -248,6 +289,7 @@ body {
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
 }
 
+/* Static Quantity Display (- 1 +) */
 .qty-static {
   display: inline-flex;
   align-items: center;
@@ -261,6 +303,7 @@ body {
   font-weight: 700;
 }
 
+/* Total Summary Box (No Tax) */
 .total-box {
   background: linear-gradient(135deg, #ecfdf5 0%, #fefce8 100%);
   border: 1.5px solid #a7f3d0;
@@ -272,7 +315,7 @@ body {
   align-items: center;
 }
 
-/* Pure CSS Radio Toggle */
+/* Payment Cards */
 .pay-card {
   border: 1.5px solid #e5e7eb;
   border-radius: 16px;
@@ -284,6 +327,11 @@ body {
   display: block;
   position: relative;
   height: 100%;
+}
+
+.pay-card:hover {
+  border-color: #cbd5e1;
+  background-color: #f8fafc;
 }
 
 .pay-icon-circle {
@@ -325,41 +373,43 @@ body {
   justify-content: center;
 }
 
-.payment-wrapper:has(#payCash:checked) label[for="payCash"] {
+/* Pure CSS Payment Toggle via :has(:checked) */
+.app-wrapper:has(#payCash:checked) label[for="payCash"] {
   border-color: #16a34a;
   background-color: #f0fdf4;
   box-shadow: 0 4px 12px rgba(22, 163, 74, 0.1);
 }
 
-.payment-wrapper:has(#payCash:checked) label[for="payCash"] .check-badge {
+.app-wrapper:has(#payCash:checked) label[for="payCash"] .check-badge {
   display: flex;
 }
 
-.payment-wrapper:has(#payKhqr:checked) label[for="payKhqr"] {
+.app-wrapper:has(#payKhqr:checked) label[for="payKhqr"] {
   border-color: #e1232e;
   background-color: #fef2f2;
   box-shadow: 0 4px 12px rgba(225, 35, 46, 0.1);
 }
 
-.payment-wrapper:has(#payKhqr:checked) label[for="payKhqr"] .check-badge {
+.app-wrapper:has(#payKhqr:checked) label[for="payKhqr"] .check-badge {
   display: flex;
   background-color: #e1232e;
 }
 
-.payment-wrapper #cashSection,
-.payment-wrapper #khqrSection {
+/* Show / Hide Cash & KHQR Sections */
+#cashSection,
+#khqrSection {
   display: none;
 }
 
-.payment-wrapper:has(#payCash:checked) #cashSection {
+.app-wrapper:has(#payCash:checked) #cashSection {
   display: block;
 }
 
-.payment-wrapper:has(#payKhqr:checked) #khqrSection {
+.app-wrapper:has(#payKhqr:checked) #khqrSection {
   display: block;
 }
 
-/* Cash Input */
+/* Cash Input Box */
 .cash-box {
   background-color: #f0fdf4;
   border: 1.5px solid #bbf7d0;
@@ -374,6 +424,7 @@ body {
   border: 1.5px solid #16a34a;
   border-radius: 12px;
   padding: 8px 14px;
+  box-shadow: 0 2px 6px rgba(22, 163, 74, 0.06);
 }
 
 .cash-input-group input {
@@ -387,7 +438,17 @@ body {
   background: transparent;
 }
 
-/* KHQR Card */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+/* Authentic Bakong KHQR Card */
 .khqr-card {
   border-radius: 18px;
   overflow: hidden;
@@ -458,48 +519,137 @@ body {
   font-size: 16px;
 }
 
+/* Confirm Pill Button with Receipt Icon */
 .btn-confirm {
-  background: linear-gradient(135deg, #059669 0%, #16a34a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #0d9468 0%, #0b845c 100%);
   color: #ffffff;
-  border: none;
-  border-radius: 14px;
-  padding: 14px;
+  border-radius: 999px;
+  padding: 15px 22px;
   font-weight: 700;
-  font-size: 16px;
+  font-size: 17px;
   width: 100%;
-  box-shadow: 0 6px 16px rgba(22, 163, 74, 0.25);
+  box-shadow: 0 8px 20px rgba(13, 148, 104, 0.25);
   cursor: pointer;
+  user-select: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.btn-confirm:hover {
+  background: linear-gradient(135deg, #0b845c 0%, #096e4c 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(13, 148, 104, 0.3);
+}
+
+/* Centered Pure CSS Receipt Overlay Modal */
+.receipt-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.52);
+  backdrop-filter: blur(2px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 16px;
+  z-index: 1050;
+}
+
+.app-wrapper:has(#receiptToggle:checked) .receipt-overlay {
+  display: flex;
+}
+
+.receipt-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 385px;
+  border-radius: 28px;
+  padding: 32px 24px 24px;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.22);
+  animation: popIn 0.2s ease-out;
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.receipt-check-circle {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: #d1fae5;
+  color: #059669;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
 }
 
 .receipt-divider {
-  border-top: 2px dashed #cbd5e1;
-  margin: 14px 0;
+  border-top: 1.5px solid #e5e7eb;
+  margin: 18px 0;
 }
 
-/* Native <dialog> sizing for Bootstrap v6 */
-dialog.receipt-dialog {
-  max-width: 440px;
-  width: calc(100% - 32px);
+/* Sync Payment Method Text on Receipt via Pure CSS */
+.rec-method-cash,
+.rec-method-khqr {
+  display: none;
+}
+
+.app-wrapper:has(#payCash:checked) .rec-method-cash {
+  display: inline;
+}
+
+.app-wrapper:has(#payKhqr:checked) .rec-method-khqr {
+  display: inline;
+}
+
+/* Receipt Action Buttons */
+.btn-receipt-print {
+  background-color: #0f172a;
+  color: #ffffff;
   border: none;
-  border-radius: 20px;
-  padding: 0;
-  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
-  margin: auto;
+  border-radius: 14px;
+  padding: 13px 16px;
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  transition: background-color 0.2s;
 }
 
-@media print {
-  body> :not(dialog[open]) {
-    display: none !important;
-  }
+.btn-receipt-print:hover {
+  background-color: #1e293b;
+}
 
-  dialog.receipt-dialog[open] {
-    position: static;
-    box-shadow: none;
-    width: 100%;
-    max-width: 100%;
-  }
+.btn-receipt-done {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  border: none;
+  border-radius: 14px;
+  padding: 13px 16px;
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  user-select: none;
+  transition: background-color 0.2s;
+}
 
-  .no-print {
-    display: none !important;
-  }
+.btn-receipt-done:hover {
+  background-color: #e5e7eb;
 }
