@@ -99,7 +99,7 @@ body {
 
 /* forget */
 .forget {
-  margin-top: 60px;
+  margin-top: 30px;
   width: 100%;
 }
 .forget .container {
@@ -107,19 +107,39 @@ body {
   margin: auto;
 }
 .forget .card{
-  padding: 50px;
+  padding: 30px;
+
+}
+.forget .image{
+  width: 200px;
+  height: 200px;
   
 }
-
+.forget .image img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+ 
+}
 .forget .btn{
   background-color: #059669;
 }
-
+.forget .OTP_input{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  text-align: center;
+}
+.forget .change_password{
+  text-align: start;
+}
+.forget .change{
+  align-items: start;
+}
 
 
 
 /*  reservation  */
-
 .reservation {
   width: 100%;
 
@@ -510,10 +530,6 @@ input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
-}
-
-input[type=number] {
-  -moz-appearance: textfield;
 }
 
 /* Authentic Bakong KHQR Card */
