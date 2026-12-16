@@ -49,26 +49,70 @@
                 <div class="drawer-body mb-2 md:mb-0">
                     <ul class="nav navbar-nav mx-auto">
                         <li class="nav-item">
-                            <a class="nav-link nav-link-custom active" aria-current="page" href="home-page.html">ទំព័រដើម</a>
+                            <a class="nav-link nav-link-custom active" aria-current="page"
+                                href="home-page.html">ទំព័រដើម</a>
                         </li>
 
                         <li class="nav-item dropdown">
-                            <a class="nav-link nav-link-custom  dropdown-toggle" href="menu.html"
-                                id="menuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                បញ្ជីមុខម្ហូប
+                            <a class="nav-link nav-link-custom dropdown-toggle d-flex align-items-center justify-content-center gap-1"
+                                href="#" id="menuToggle" role="button" data-bs-toggle="menu" aria-expanded="false">
+                                <span>បញ្ជីមុខម្ហូប</span>
                             </a>
-                            <ul class="dropdown-menu dropdown-custom shadow-lg text-center text-md-start"
-                                aria-labelledby="menuDropdown">
-                                <li><a class="dropdown-item" href="soup.html">ប្រភេទសម្លរ</a></li>
-                                <li><a class="dropdown-item" href="grilled.html">ប្រភេទចៀននិងបំពង</a></li>
-                                <li><a class="dropdown-item" href="burn.html">ប្រភេទអាំងនិងដុត</a></li>
-                                <li><a class="dropdown-item" href="dessert.html">ប្រភេទបង្អែម</a></li>
-                                <li><a class="dropdown-item" href="drink.html">ភេសជ្ជៈ</a></li>
-                            </ul>
+
+                            <div class="menu dropdown-menu dropdown-custom shadow-lg border-0 p-2"
+                                aria-labelledby="menuToggle">
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center justify-content-between fw-semibold bg-light mb-1 py-2"
+                                    href="menu.html">
+                                    <span><i class="bi bi-grid-fill me-2"></i>មើលមុខម្ហូបទាំងអស់</span>
+                                    <i class="bi bi-arrow-right-short fs-5"></i>
+                                </a>
+
+                                <hr class="dropdown-divider my-1 opacity-25">
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="soup.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cup-hot-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទសម្លរ</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="grilled.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-brightness-high-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទចៀននិងបំពង</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="burn.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-fire"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទអាំងនិងដុត</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="dessert.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cake2-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទបង្អែម</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="drink.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cup-straw"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ភេសជ្ជៈ</div>
+                                    </div>
+                                </a>
+                            </div>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link nav-link-custom" href="recommand.html">ការវាយតម្លៃ</a>
+                            <a class="nav-link nav-link-custom" href="feedback.html">ការវាយតម្លៃ</a>
                         </li>
 
                         <li class="nav-item">
@@ -81,16 +125,11 @@
                     </ul>
 
                     <div class="d-flex align-items-center justify-content-center gap-2 pb-3 pb-md-0">
-                        <button class="btn btn-top-action" type="button">
-                            <i class="bi bi-arrow-counterclockwise me-1"></i>
-                            <span>Status</span>
-                        </button>
 
-                        <button class="btn btn-cart position-relative" type="button">
+                        <a class="btn btn-cart position-relative" type="button" href="cart.html">
                             <i class="bi bi-bag-fill me-1"></i>
-                            <a href="cart.html" class="text-decoration-none">កញ្ចប់</a>
-                            <span class="cart-badge badge rounded-pill bg-danger ms-1">0</span>
-                        </button>
+                            <span>កញ្ចប់</span>
+                        </a>
 
                         <a href="profile.html" class="btn btn-profile" aria-label="Profile Settings">
                             <img class="btn-profile" src="assets/images/profile.jpg">
@@ -102,8 +141,8 @@
     </nav>
 
     <section class="hero-section">
-        <div class="container">
-            <div class="bg-blur">
+        <div class="container ">
+            <div>
                 <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
                     <div class="position-relative rounded-5 overflow-hidden">
 
@@ -176,57 +215,279 @@
                     </div>
                 </div>
             </div>
+
         </div>
     </section>
 
+    <section class="popular py-5">
+        <div class="container">
+            <div class="d-flex flex-wrap align-items-end justify-content-between gap-2 mb-4">
+                <h2 class="title mb-1 ">ម្ហូបល្បីប្រចាំហាង</h2>
+                <a href="menu.html" class="btn btn-outline-warning rounded-pill px-3">មើលទាំងអស់</a>
+            </div>
+
+            <div class="row g-3 md:g-4">
+                <!-- Card 1 -->
+                <div class="col-12 sm:col-6 md:col-4 lg:col-4">
+                    <article class="card card-custom h-100 border-0 shadow-sm overflow-hidden" data-bs-toggle="dialog"
+                        data-bs-target="#dishSamlorKorkor" role="button">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/soup/សម្លរកកូរ.jpg" class="card-img-top object-fit-cover"
+                                alt="សម្លរកកូរ">
+                        </div>
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex align-items-start justify-content-between gap-2 mb-2">
+                                <h5 class="card-title fw-bold mb-0">សម្លរកកូរ</h5>
+                                <span class="badge text-bg-warning-subtle rounded-pill">ពេញនិយម</span>
+                            </div>
+                            <p class="fw-semibold \ mb-3">តម្លៃ៖ ២០,០០០ រៀល</p>
+                            <a href="cart.html" class="btn btn-warning w-100 mt-auto fw-semibold">កន្ត្រកទំនិញ</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-12 sm:col-6 md:col-4 lg:col-4">
+                    <article class="card card-custom h-100 border-0 shadow-sm overflow-hidden" data-bs-toggle="dialog"
+                        data-bs-target="#dishFriedShrimp" role="button">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/fried/បង្គារបំពង.jpg" class="card-img-top object-fit-cover"
+                                alt="បង្គារបំពង">
+                        </div>
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex align-items-start justify-content-between gap-2 mb-2">
+                                <h5 class="card-title fw-bold mb-0">បង្គារបំពង</h5>
+                                <span
+                                    class="badge text-bg-warning-subtle text-warning-emphasis rounded-pill">ពេញនិយម</span>
+                            </div>
+                            <p class="fw-semibold text-warning-emphasis mb-3">តម្លៃ៖ ២០,០០០ រៀល</p>
+                            <a href="cart.html" class="btn btn-warning w-100 mt-auto fw-semibold">កន្ត្រកទំនិញ</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-12 sm:col-6 md:col-4 lg:col-4">
+                    <article class="card card-custom h-100 border-0 shadow-sm overflow-hidden" data-bs-toggle="dialog"
+                        data-bs-target="#dishHoneyChicken" role="button">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/grilled/មាន់អាំងទឹកឃ្មុំ.jpg" class="card-img-top object-fit-cover"
+                                alt="មាន់អាំងទឹកឃ្មុំ">
+                        </div>
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex align-items-start justify-content-between gap-2 mb-2">
+                                <h5 class="card-title fw-bold mb-0">មាន់អាំងទឹកឃ្មុំ</h5>
+                                <span
+                                    class="badge text-bg-warning-subtle text-warning-emphasis rounded-pill">ពេញនិយម</span>
+                            </div>
+                            <p class="fw-semibold text-warning-emphasis mb-3">តម្លៃ៖ ២០,០០០ រៀល</p>
+                            <a href="cart.html" class="btn btn-warning w-100 mt-auto fw-semibold">កន្ត្រកទំនិញ</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Card 4 (Fixed image/title match) -->
+                <div class="col-12 sm:col-6 md:col-4 lg:col-4">
+                    <article class="card card-custom h-100 border-0 shadow-sm overflow-hidden" data-bs-toggle="dialog"
+                        data-bs-target="#dishNomKor" role="button">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/dessert/នំកូរ.jpg" class="card-img-top object-fit-cover"
+                                alt="នំកូរ">
+                        </div>
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex align-items-start justify-content-between gap-2 mb-2">
+                                <h5 class="card-title fw-bold mb-0">នំកូរ</h5>
+                                <span
+                                    class="badge text-bg-warning-subtle text-warning-emphasis rounded-pill">បង្អែម</span>
+                            </div>
+                            <p class="fw-semibold text-warning-emphasis mb-3">តម្លៃ៖ ២០,០០០ រៀល</p>
+                            <a href="cart.html" class="btn btn-warning w-100 mt-auto fw-semibold">កន្ត្រកទំនិញ</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="new-arrival py-5 bg-light">
+        <div class="container">
+            <div class="d-flex flex-wrap align-items-end justify-content-between gap-2 mb-4">
+                <h2 class="title mb-1">ម្ហូបថ្មីៗ</h2>
+                <span
+                    class="badge text-bg-success-subtle text-success-emphasis rounded-pill px-3 py-2">ថ្មីប្រចាំសប្តាហ៍</span>
+            </div>
+
+            <div class="row g-3 md:g-4">
+                <!-- New Arrival 1 -->
+                <div class="col-12 sm:col-6 md:col-4 lg:col-4">
+                    <article class="card card-custom h-100 border-0 shadow-sm overflow-hidden" data-bs-toggle="dialog"
+                        data-bs-target="#dishIceCream1" role="button">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/dessert/1.jpg" class="card-img-top object-fit-cover"
+                                alt="ការ៉េមដូង">
+                        </div>
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex align-items-start justify-content-between gap-2 mb-2">
+                                <h5 class="card-title fw-bold mb-0">ការ៉េម</h5>
+                                <span
+                                    class="badge text-bg-success-subtle text-success-emphasis rounded-pill">ថ្មី</span>
+                            </div>
+                            <p class="fw-semibold text-warning-emphasis mb-3">តម្លៃ៖ ៨,០០០ រៀល</p>
+                            <a href="cart.html" class="btn btn-outline-dark w-100 mt-auto fw-semibold">កន្ត្រកទំនិញ</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- New Arrival 2 -->
+                <div class="col-12 sm:col-6 md:col-4 lg:col-4">
+                    <article class="card card-custom h-100 border-0 shadow-sm overflow-hidden" data-bs-toggle="dialog"
+                        data-bs-target="#dishIceCream2" role="button">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/dessert/2.jpg" class="card-img-top object-fit-cover"
+                                alt="ការ៉េមចម្រុះ">
+                        </div>
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex align-items-start justify-content-between gap-2 mb-2">
+                                <h5 class="card-title fw-bold mb-0">ការ៉េម</h5>
+                                <span
+                                    class="badge text-bg-success-subtle text-success-emphasis rounded-pill">ថ្មី</span>
+                            </div>
+                            <p class="fw-semibold text-warning-emphasis mb-3">តម្លៃ៖ ៨,០០០ រៀល</p>
+                            <a href="cart.html" class="btn btn-outline-dark w-100 mt-auto fw-semibold">កន្ត្រកទំនិញ</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- New Arrival 3 -->
+                <div class="col-12 sm:col-6 md:col-4 lg:col-4">
+                    <article class="card card-custom h-100 border-0 shadow-sm overflow-hidden" data-bs-toggle="dialog"
+                        data-bs-target="#dishIceCream3" role="button">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/dessert/3.jpg" class="card-img-top object-fit-cover"
+                                alt="ការ៉េមពិសេស">
+                        </div>
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex align-items-start justify-content-between gap-2 mb-2">
+                                <h5 class="card-title fw-bold mb-0">ការ៉េម</h5>
+                                <span
+                                    class="badge text-bg-success-subtle text-success-emphasis rounded-pill">ថ្មី</span>
+                            </div>
+                            <p class="fw-semibold text-warning-emphasis mb-3">តម្លៃ៖ ៨,០០០ រៀល</p>
+                            <a href="cart.html" class="btn btn-outline-dark w-100 mt-auto fw-semibold">កន្ត្រកទំនិញ</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- New Arrival 4 -->
+                <div class="col-12 sm:col-6 md:col-4 lg:col-4">
+                    <article class="card card-custom h-100 border-0 shadow-sm overflow-hidden" data-bs-toggle="dialog"
+                        data-bs-target="#dishSausage" role="button">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/fried/សាច់ក្រកចៀន.jpg" class="card-img-top object-fit-cover"
+                                alt="សាច់ក្រកចៀន">
+                        </div>
+                        <div class="card-body d-flex flex-column p-3">
+                            <div class="d-flex align-items-start justify-content-between gap-2 mb-2">
+                                <h5 class="card-title fw-bold mb-0">សាច់ក្រកចៀន</h5>
+                                <span
+                                    class="badge text-bg-success-subtle text-success-emphasis rounded-pill">ថ្មី</span>
+                            </div>
+                            <p class="fw-semibold text-warning-emphasis mb-3">តម្លៃ៖ ២០,០០០ រៀល</p>
+                            <a href="cart.html" class="btn btn-outline-dark w-100 mt-auto fw-semibold">កន្ត្រកទំនិញ</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <section class="gallery py-5">
         <div class="container">
-            <h1 class="title text-center py-5 fw-bold text-decoration-underline">Gallery</h1>
-            <div class="row g-4">
-                <div class="col-4">
-                    <div class="card">
-                        <img src="assets/images/gallery/1.jpg">
+            <div class="text-center mb-4">
+                <span
+                    class="badge text-bg-warning-subtle rounded-pill px-3 py-2 mb-2">រូបភាពពីហាង</span>
+                <h2 class="title mb-1">វិចិត្រសាលរូបភាព</h2>
+            </div>
+
+            <div class="gallery-slider" role="region" aria-label="Gallery horizontal slider">
+                <div class="gallery-slide">
+                    <div class="gallery-card card border-0 shadow-sm h-100 mb-0 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/gallery/1.jpg" class="card-img-top object-fit-cover"
+                                alt="">
+                        </div>
                     </div>
                 </div>
-                <div class="col-4">
-                    <div class="card">
-                        <img src="assets/images/gallery/2.jpg">
+
+                <div class="gallery-slide">
+                    <div class="gallery-card card border-0 shadow-sm h-100 mb-0 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/gallery/2.jpg" class="card-img-top object-fit-cover"
+                                alt="">
+                        </div>
                     </div>
                 </div>
-                <div class="col-4">
-                    <div class="card">
-                        <img src="assets/images/gallery/3.jpg">
+
+                <div class="gallery-slide">
+                    <div class="gallery-card card border-0 shadow-sm h-100 mb-0 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/gallery/3.jpg" class="card-img-top object-fit-cover"
+                                alt="">
+                        </div>
                     </div>
                 </div>
-                <div class="col-4">
-                    <div class="card">
-                        <img src="assets/images/gallery/4.jpg">
+
+                <div class="gallery-slide">
+                    <div class="gallery-card card border-0 shadow-sm h-100 mb-0 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/gallery/4.jpg" class="card-img-top object-fit-cover"
+                                alt="">
+                        </div>
                     </div>
                 </div>
-                <div class="col-4">
-                    <div class="card">
-                        <img src="assets/images/gallery/5.jpg">
+
+                <div class="gallery-slide">
+                    <div class="gallery-card card border-0 shadow-sm h-100 mb-0 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/gallery/5.jpg" class="card-img-top object-fit-cover"
+                                alt="">
+                        </div>
                     </div>
                 </div>
-                <div class="col-4">
-                    <div class="card">
-                        <img src="assets/images/gallery/6.jpg">
+
+                <div class="gallery-slide">
+                    <div class="gallery-card card border-0 shadow-sm h-100 mb-0 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/gallery/6.jpg" class="card-img-top object-fit-cover"
+                                alt="">
+                        </div>
                     </div>
                 </div>
-                <div class="col-4">
-                    <div class="card">
-                        <img src="assets/images/gallery/7.jpg">
+
+                <div class="gallery-slide">
+                    <div class="gallery-card card border-0 shadow-sm h-100 mb-0 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/gallery/7.jpg" class="card-img-top object-fit-cover"
+                                alt="">
+                        </div>
                     </div>
                 </div>
-                <div class="col-4">
-                    <div class="card">
-                        <img src="assets/images/gallery/8.jpg">
+
+                <div class="gallery-slide">
+                    <div class="gallery-card card border-0 shadow-sm h-100 mb-0 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/gallery/8.jpg" class="card-img-top object-fit-cover"
+                                alt="">
+                        </div>
                     </div>
                 </div>
-                <div class="col-4">
-                    <div class="card">
-                        <img src="assets/images/gallery/9.jpg">
+
+                <div class="gallery-slide">
+                    <div class="gallery-card card border-0 shadow-sm h-100 mb-0 overflow-hidden">
+                        <div class="ratio ratio-4x3">
+                            <img src="assets/images/gallery/9.jpg" class="card-img-top object-fit-cover"
+                                alt="">
+                        </div>
                     </div>
                 </div>
             </div>
@@ -235,7 +496,6 @@
 
 
     <footer class="py-5" data-bs-theme="dark">
-        <hr>
         <div class="container">
             <div class="row">
                 <div class="col-3">

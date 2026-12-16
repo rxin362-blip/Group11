@@ -163,7 +163,7 @@ footer a:hover {
 }
 
 footer {
-    background-color: #121212; /* Your custom dark background */
+    background-color: #123233;
     color: #f8f9fa;
 }
 
@@ -172,6 +172,6 @@ footer .card {
     color: inherit;
 }
 
-footer hr {
-    border-color: rgba(255, 255, 255, 0.2);
+dialog.dialog:not([open]) {
+    display: none !important;
 }

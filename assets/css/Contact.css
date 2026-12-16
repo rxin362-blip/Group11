@@ -29,7 +29,6 @@ body {
   border-bottom: 1px solid var(--line);
   color: var(--text);
 }
-
 .hero-banner { padding-top: 90px !important; padding-bottom: 60px !important; }
 
 .page-hero h1 {
