@@ -123,6 +123,7 @@ body {
 }
 .forget .btn{
   background-color: #059669;
+  color:  #ffffff;;
 }
 .forget .OTP_input{
   width: 50px;
@@ -135,9 +136,28 @@ body {
 }
 .forget .change{
   align-items: start;
+  width: 100% !important;
 }
+.forget .title{
+  color: #eab308;
+}
+.forget .input-group-custom {
+  border: 1px solid #333333;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  padding: 0.4rem 0.85rem;
+  transition: border-color 0.2s ease;
 
-
+}
+.forget .input-group-custom input {
+  background: transparent;
+  border: none;
+  color: #111827;
+  outline: none;
+  width: 100%;
+  font-size: 0.95rem;
+}
 
 /*  reservation  */
 .reservation {
