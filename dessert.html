@@ -22,7 +22,7 @@
 
 <body>
 
-    <nav class="navbar  lg:navbar-expand navbar-custom position-sticky">
+    <nav class="navbar  lg:navbar-expand navbar-custom sticky-top">
         <div class="container">
             <a class="navbar-brand" href="#">
                 <div class="d-flex flex-column">
@@ -49,12 +49,13 @@
                 <div class="drawer-body mb-2 md:mb-0">
                     <ul class="nav navbar-nav mx-auto">
                         <li class="nav-item">
-                            <a class="nav-link nav-link-custom " aria-current="page" href="home-page.html">ទំព័រដើម</a>
+                            <a class="nav-link nav-link-custom active" aria-current="page"
+                                href="home-page.html">ទំព័រដើម</a>
                         </li>
 
                         <li class="nav-item dropdown">
-                            <a class="nav-link nav-link-custom active dropdown-toggle" href="menu.html"
-                                id="menuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <a class="nav-link nav-link-custom  dropdown-toggle" href="menu.html" id="menuDropdown"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
                                 បញ្ជីមុខម្ហូប
                             </a>
                             <ul class="dropdown-menu dropdown-custom shadow-lg text-center text-md-start"
@@ -68,7 +69,7 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link nav-link-custom" href="recommand.html">ការវាយតម្លៃ</a>
+                            <a class="nav-link nav-link-custom" href="feedback.html">ការវាយតម្លៃ</a>
                         </li>
 
                         <li class="nav-item">
@@ -86,11 +87,11 @@
                             <span>Status</span>
                         </button>
 
-                        <button class="btn btn-cart position-relative" type="button">
+                        <a class="btn btn-cart position-relative" type="button" href="cart.html">
                             <i class="bi bi-bag-fill me-1"></i>
-                            <a href="cart.html" class="text-decoration-none">កញ្ចប់</a>
+                            <span>កញ្ចប់</span>
                             <span class="cart-badge badge rounded-pill bg-danger ms-1">0</span>
-                        </button>
+                        </a>
 
                         <a href="profile.html" class="btn btn-profile" aria-label="Profile Settings">
                             <img class="btn-profile" src="assets/images/profile.jpg">
@@ -101,10 +102,44 @@
         </div>
     </nav>
 
+    <section class="dessert mb-5 d-flex align-items-center justify-content-center text-center">
+    <div class="blur w-100">
+        <div class="container ">
+            <h3 class="text">ប្រភេទបង្អែម</h3>
+            <p class="sub-text  mx-auto">
+                បង្អែមខ្មែរ មានភាពសម្បូរបែប និងមានរសជាតិផ្អែមឈ្ងុយបែបធម្មជាតិ ដោយប្រើគ្រឿងផ្សំសំខាន់ៗដូចជា ខ្ទិះដូង ស្ករត្នោត អង្ករដំណើប សណ្ដែក និងបន្លែផ្លែឈើដូចជា ចេក ល្ពៅ ដំឡូង និងត្រាវ។
+            </p>
+        </div>
+    </div>
+</section>
+
     <section class="our-menu">
         <div class="container">
-            <div class="title">ប្រភេទបង្អែម</div>
-            <hr class="text-center">
+            <div class="mb-10">
+                <div class="row justify-content-between">
+                    <div class="col-7">
+                            <div class="d-flex gap-5">
+                                <input class="form-control" type="text" id="sizesInputDefault" placeholder=" Search"
+                                    aria-label="Default input example">
+                                    <button class="btn btn-outline-secondary">search</button>
+                            </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="card">
+                            <div class="form-field">
+                                <select class="form-control" id="exampleFormControlSelect2">
+                                    <option value="0">Filter</option>
+                                    <option value="1">តម្លៃចាប់ពី​ ៥០០០០រៀលឡើងទៅ</option>
+                                    <option value="2">តម្លៃចន្លោះពី ​១០០០០​ -​ ២០០០០រៀល</option>
+                                    <option value="3">តម្លៃចាប់ពី​​​ ២០០០០រៀលឡើងទៅ</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- <hr class="text-center"> -->
+
             <div class="row g-3">
                 <!-- dessert -->
                 <div class="col-12 sm:col-6 md:col-4 lg:col-3">
@@ -112,7 +147,7 @@
                         <div class="card-body">
                             <img src="assets/images/dessert/1.jpg" class="card-img" alt="...">
                             <h5 class="mt-2 mb-0 card-title">ការ៉េម</h5>
-                            <small class="fg-3">តម្លៃ:២០០០០រៀល</small>
+                            <small class="fg-3">តម្លៃ:៨០០០រៀល</small>
                             <a href="cart" class="btn">កន្ត្រកទំនិញ</a>
                         </div>
                     </div>
@@ -122,7 +157,7 @@
                         <div class="card-body">
                             <img src="assets/images/dessert/2.jpg" class="card-img" alt="...">
                             <h5 class="mt-2 mb-0 card-title">ការ៉េម</h5>
-                            <small class="fg-3">តម្លៃ:២០០០០រៀល</small>
+                            <small class="fg-3">តម្លៃ:៨០០០រៀល</small>
                             <a href="cart" class="btn">កន្ត្រកទំនិញ</a>
                         </div>
                     </div>
@@ -132,7 +167,7 @@
                         <div class="card-body">
                             <img src="assets/images/dessert/3.jpg" class="card-img" alt="...">
                             <h5 class="mt-2 mb-0 card-title">ការ៉េម</h5>
-                            <small class="fg-3">តម្លៃ:២០០០០រៀល</small>
+                            <small class="fg-3">តម្លៃ:៨០០០រៀល</small>
                             <a href="cart" class="btn">កន្ត្រកទំនិញ</a>
                         </div>
                     </div>
@@ -142,7 +177,7 @@
                         <div class="card-body">
                             <img src="assets/images/dessert/នំកូរ.jpg" class="card-img" alt="...">
                             <h5 class="mt-2 mb-0 card-title">នំកូរ</h5>
-                            <small class="fg-3">តម្លៃ:២០០០០រៀល</small>
+                            <small class="fg-3">តម្លៃ:៨០០០រៀល</small>
                             <a href="cart" class="btn">កន្ត្រកទំនិញ</a>
                         </div>
                     </div>
@@ -152,7 +187,7 @@
                         <div class="card-body">
                             <img src="assets/images/dessert/បបរសណ្តែកសៀង.jpg" class="card-img" alt="...">
                             <h5 class="mt-2 mb-0 card-title">បបរសណ្តែក</h5>
-                            <small class="fg-3">តម្លៃ:២០០០០រៀល</small>
+                            <small class="fg-3">តម្លៃ:៨០០០រៀល</small>
                             <a href="cart" class="btn">កន្ត្រកទំនិញ</a>
                         </div>
                     </div>
