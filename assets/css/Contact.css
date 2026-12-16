@@ -17,7 +17,6 @@ body {
   font-family: 'Kantumruy Pro', 'Noto Sans', sans-serif;
   background-color: var(--ink);
   color: var(--text);
-  line-height: 1.8;
 }a
 
 /* .font-moul { font-family: 'Moul', serif; font-weight: 400; } */
@@ -48,10 +47,10 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("/assets/images/soup/សម្លរកកូរ.jpg");
+  background-image: url("https://i.pinimg.com/1200x/38/38/df/3838df8c6003450c76a176f9c99aaa44.jpg");
   background-size: cover;
   background-position: center;
-  filter: blur(5px);
+  filter: blur(15px);
   transform: scale(1.05);
   z-index: 0;
 }
@@ -123,6 +122,9 @@ body {
 }
 
 /* Form / map / social cards */
+.cx-section{
+  background-color: #e4e4e450;
+}
 .cx-card {
   background-color: var(--teal);
   border: 1px solid var(--line);
