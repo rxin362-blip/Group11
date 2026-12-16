@@ -31,13 +31,13 @@ body {
     scroll-snap-align: start;
 }
 
-@media (width >= 576px) {
+@media (width >=576px) {
     .gallery-slide {
         flex: 0 0 calc(50% - 10px);
     }
 }
 
-@media (width >= 768px) {
+@media (width >=768px) {
     .gallery-slide {
         flex: 0 0 calc(33.333% - 14px);
     }
@@ -270,14 +270,6 @@ body {
     padding: 20px 0;
 }
 
-.ruler {
-    border: 0;
-    height: 3px;
-    background-color: #f59e0b;
-    margin: 0 auto;
-    width: 75%;
-    border-radius: 999px;
-}
 
 .our-menu {
     padding: 80px 0;
@@ -392,4 +384,82 @@ body {
     max-width: 720px;
     margin: 0 auto;
     line-height: 1.75;
+}
+
+/* side bar */
+
+.sidebar-khmer {
+    background-color: #231b16;
+    border: 1px solid rgba(223, 177, 91, 0.25);
+    border-radius: 14px;
+    position: sticky;
+    top: 84px;
+}
+
+.sidebar-heading {
+    font-size: 18px;
+    font-weight: 700;
+    color: #f0ca78;
+}
+
+.sidebar-link {
+    color: #f6efe4;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 10px 14px;
+    border-radius: 9px;
+    border: 1px solid transparent;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.sidebar-link:hover,
+.sidebar-link:focus {
+    color: #f0ca78;
+    background-color: rgba(223, 177, 91, 0.12);
+    border-color: rgba(223, 177, 91, 0.25);
+}
+
+.sidebar-link.active {
+    color: #16100c;
+    font-weight: 700;
+    background: linear-gradient(135deg, #dfb15b, #9a6b3f);
+}
+
+.category-group {
+    scroll-margin-top: 88px;
+}
+
+.category-heading {
+    font-size: 22px;
+    font-weight: 700;
+    color: #f0ca78;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(223, 177, 91, 0.24);
+}
+
+.sidebar-divider {
+    height: 1px;
+    background-color: rgba(223, 177, 91, 0.2);
+}
+
+.sidebar-label {
+    font-size: 12px;
+    color: #cbbba6;
+    margin-bottom: 4px;
+}
+
+.sidebar-value {
+    font-size: 14px;
+    font-weight: 600;
+    color: #f6efe4;
+}
+
+.sidebar-sticky {
+    position: sticky;
+    top: 85px;
+    align-self: flex-start;
+    z-index: 1010;
 }
