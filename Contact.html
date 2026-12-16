@@ -44,26 +44,70 @@
                 <div class="drawer-body mb-2 md:mb-0">
                     <ul class="nav navbar-nav mx-auto">
                         <li class="nav-item">
-                            <a class="nav-link nav-link-custom " aria-current="page" href="home-page.html">ទំព័រដើម</a>
+                            <a class="nav-link nav-link-custom " aria-current="page"
+                                href="home-page.html">ទំព័រដើម</a>
                         </li>
 
                         <li class="nav-item dropdown">
-                            <a class="nav-link nav-link-custom  dropdown-toggle" href="menu.html"
-                                id="menuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                បញ្ជីមុខម្ហូប
+                            <a class="nav-link nav-link-custom dropdown-toggle d-flex align-items-center justify-content-center gap-1"
+                                href="#" id="menuToggle" role="button" data-bs-toggle="menu" aria-expanded="false">
+                                <span>បញ្ជីមុខម្ហូប</span>
                             </a>
-                            <ul class="dropdown-menu dropdown-custom shadow-lg text-center text-md-start"
-                                aria-labelledby="menuDropdown">
-                                <li><a class="dropdown-item" href="soup.html">ប្រភេទសម្លរ</a></li>
-                                <li><a class="dropdown-item" href="grilled.html">ប្រភេទចៀននិងបំពង</a></li>
-                                <li><a class="dropdown-item" href="burn.html">ប្រភេទអាំងនិងដុត</a></li>
-                                <li><a class="dropdown-item" href="dessert.html">ប្រភេទបង្អែម</a></li>
-                                <li><a class="dropdown-item" href="drink.html">ភេសជ្ជៈ</a></li>
-                            </ul>
+
+                            <div class="menu dropdown-menu dropdown-custom shadow-lg border-0 p-2"
+                                aria-labelledby="menuToggle">
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center justify-content-between fw-semibold bg-light mb-1 py-2"
+                                    href="menu.html">
+                                    <span><i class="bi bi-grid-fill me-2"></i>មើលមុខម្ហូបទាំងអស់</span>
+                                    <i class="bi bi-arrow-right-short fs-5"></i>
+                                </a>
+
+                                <hr class="dropdown-divider my-1 opacity-25">
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="soup.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cup-hot-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទសម្លរ</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="grilled.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-brightness-high-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទចៀននិងបំពង</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="burn.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-fire"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទអាំងនិងដុត</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="dessert.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cake2-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទបង្អែម</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="drink.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cup-straw"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ភេសជ្ជៈ</div>
+                                    </div>
+                                </a>
+                            </div>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link nav-link-custom" href="recommand.html">ការវាយតម្លៃ</a>
+                            <a class="nav-link nav-link-custom" href="feedback.html">ការវាយតម្លៃ</a>
                         </li>
 
                         <li class="nav-item">
@@ -76,16 +120,11 @@
                     </ul>
 
                     <div class="d-flex align-items-center justify-content-center gap-2 pb-3 pb-md-0">
-                        <button class="btn btn-top-action" type="button">
-                            <i class="bi bi-arrow-counterclockwise me-1"></i>
-                            <span>Status</span>
-                        </button>
 
-                        <button class="btn btn-cart position-relative" type="button">
+                        <a class="btn btn-cart position-relative" type="button" href="cart.html">
                             <i class="bi bi-bag-fill me-1"></i>
-                            <a href="cart.html" class="text-decoration-none">កញ្ចប់</a>
-                            <span class="cart-badge badge rounded-pill bg-danger ms-1">0</span>
-                        </button>
+                            <span>កញ្ចប់</span>
+                        </a>
 
                         <a href="profile.html" class="btn btn-profile" aria-label="Profile Settings">
                             <img class="btn-profile" src="assets/images/profile.jpg">
@@ -253,8 +292,7 @@
     </div>
   </section>
 
-    <footer class="py-5" data-bs-theme="dark">
-        <hr>
+ <footer class="py-5" data-bs-theme="dark">
         <div class="container">
             <div class="row">
                 <div class="col-3">
