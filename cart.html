@@ -4,180 +4,328 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cart</title>
-  
-  <link href="assets/vendor/bootstrap/css/bootstrap.css" rel="stylesheet" />
+  <title>កញ្ចប់អាហារ & ទូទាត់ប្រាក់</title>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.css">
+  <!-- Google Fonts: Kantumruy Pro -->
   <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
-    <link rel="stylesheet" href="assets/css/style.css">
-
-  
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/navbar-and-footer.css">
 </head>
 
 <body>
+  <nav class="navbar  lg:navbar-expand navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <div class="d-flex flex-column">
+          <span class="brand-title">រសជាតិខ្មែរ</span>
+          <span class="brand-subtitle">AUTHENTIC KHMER CUISINE</span>
+        </div>
+      </a>
 
-  <div class="app-wrapper">
-   
-    <input type="radio" name="paymentMethod" id="payCash" class="d-none" />
-    <input type="radio" name="paymentMethod" id="payKhqr" class="d-none" checked />
+      <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+        aria-controls="navbarDrawer" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+
+      <dialog class="drawer drawer-end" tabindex="-1" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+        <div class="drawer-header">
+          <a class="navbar-brand" href="#">
+            <div class="d-flex flex-column">
+              <span class="brand-title font-moul">រសជាតិខ្មែរ</span>
+              <span class="brand-subtitle">AUTHENTIC KHMER CUISINE</span>
+            </div>
+          </a>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+        <div class="drawer-body mb-2 md:mb-0">
+          <ul class="nav navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link nav-link-custom active" aria-current="page" href="home-page.html">ទំព័រដើម</a>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link nav-link-custom  dropdown-toggle" href="menu.html" id="menuDropdown" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false">
+                បញ្ជីមុខម្ហូប
+              </a>
+              <ul class="dropdown-menu dropdown-custom shadow-lg text-center text-md-start"
+                aria-labelledby="menuDropdown">
+                <li><a class="dropdown-item" href="soup.html">ប្រភេទសម្លរ</a></li>
+                <li><a class="dropdown-item" href="grilled.html">ប្រភេទចៀននិងបំពង</a></li>
+                <li><a class="dropdown-item" href="burn.html">ប្រភេទអាំងនិងដុត</a></li>
+                <li><a class="dropdown-item" href="dessert.html">ប្រភេទបង្អែម</a></li>
+                <li><a class="dropdown-item" href="drink.html">ភេសជ្ជៈ</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link nav-link-custom" href="recommand.html">ការវាយតម្លៃ</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link nav-link-custom" href="contact.html">ទំនាក់ទំនង</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link nav-link-custom" href="About.html">អំពីយើង</a>
+            </li>
+          </ul>
+
+          <div class="d-flex align-items-center justify-content-center gap-2 pb-3 pb-md-0">
+            <button class="btn btn-top-action" type="button">
+              <i class="bi bi-arrow-counterclockwise me-1"></i>
+              <span>Status</span>
+            </button>
+
+            <button class="btn btn-cart position-relative" type="button" commandfor="invokerDrawer"
+              command="show-modal">
+              <i class="bi bi-bag-fill me-1"></i>
+              <a href="cart.html" class="text-decoration-none">កញ្ចប់</a>
+              <span class="cart-badge badge rounded-pill bg-danger ms-1">0</span>
+            </button>
+
+            <a href="profile.html" class="btn btn-profile" aria-label="Profile Settings">
+              <img class="btn-profile" src="assets/images/profile.jpg">
+            </a>
+          </div>
+        </div>
+      </dialog>
+    </div>
+  </nav>
+  <div class="checkout-wrapper py-5">
+
+    <input type="radio" name="paymentMethod" id="payCash" class="d-none" checked />
+    <input type="radio" name="paymentMethod" id="payKhqr" class="d-none" />
     <input type="checkbox" id="receiptToggle" class="d-none" />
 
-    
-    <div class="order-drawer" id="invokerDrawer" aria-labelledby="invokerDrawerLabel">
-      <!-- Header -->
-      <div class="drawer-header">
-        <div>
-          <h5 class="fw-bold mb-0">កញ្ចប់អាហាររបស់អ្នក</h5>
-          <small class="opacity-75">សូមពិនិត្យមុខម្ហូប និងជ្រើសរើសការទូទាត់</small>
+    <div class="row g-4 align-items-start">
+      <!-- Left Column: Food Items Table -->
+      <div class="col-7">
+        <div class="table-responsive">
+          <table class="items-table">
+            <thead>
+              <tr>
+                <th>លេខរៀង</th>
+                <th>ឈ្មោះទំនិញ</th>
+                <th>ប្រភេទ</th>
+                <th>ចំនួន</th>
+                <th>តម្លៃ</th>
+                <th>លុប</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="fw-bold text-dark">1</td>
+                <td>
+                  <div class="d-flex align-items-center gap-3">
+                    <img src="assets/images/soup/សម្លរម្ជូរគ្រឿងសាច់គោ.jpg" alt="សម្លម្ជូរគ្រឿងសាច់គោ"
+                      class="item-thumb" />
+                    <span class="fw-medium text-dark">សម្លម្ជូរគ្រឿងសាច់គោ</span>
+                  </div>
+                </td>
+                <td>សម្លរ</td>
+                <td>
+                  <span class="qty-box-readonly">1</span>
+                </td>
+                <td class="fw-semibold">២០០០០រៀល</td>
+                <td>
+                  <span class="remove-icon-readonly" title="មើលតែប៉ុណ្ណោះ">&times;</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="fw-bold text-dark">2</td>
+                <td>
+                  <div class="d-flex align-items-center gap-3">
+                    <img src="assets/images/soup/ស្ងោរជ្រក់មាន់.jpg" alt="ស្ងោរជ្រក់មាន់" class="item-thumb" />
+                    <span class="fw-medium text-dark">ស្ងោរជ្រក់មាន់</span>
+                  </div>
+                </td>
+                <td>ស្ងោរ</td>
+                <td>
+                  <span class="qty-box-readonly">1</span>
+                </td>
+                <td class="fw-semibold">២០០០០រៀល</td>
+                <td>
+                  <span class="remove-icon-readonly" title="មើលតែប៉ុណ្ណោះ">&times;</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="fw-bold text-dark">1</td>
+                <td>
+                  <div class="d-flex align-items-center gap-3">
+                    <img src="assets/images/dessert/នំកូរ.jpg" alt="នំកូរ" class="item-thumb" />
+                    <span class="fw-medium text-dark">នំកូរ</span>
+                  </div>
+                </td>
+                <td>បង្អែម</td>
+                <td>
+                  <span class="qty-box-readonly">1</span>
+                </td>
+                <td class="fw-semibold">៥០០០រៀល</td>
+                <td>
+                  <span class="remove-icon-readonly" title="មើលតែប៉ុណ្ណោះ">&times;</span>
+                </td>
+              </tr>
+              <tr>
+                <td class="fw-bold text-dark">1</td>
+                <td>
+                  <div class="d-flex align-items-center gap-3">
+                    <img src="assets/images/drink/coca cola.jpg" alt="coca cola" class="item-thumb" />
+                    <span class="fw-medium text-dark">coca cola</span>
+                  </div>
+                </td>
+                <td>ភេសជ្ជៈ</td>
+                <td>
+                  <span class="qty-box-readonly">1</span>
+                </td>
+                <td class="fw-semibold">៣០០០រៀល</td>
+                <td>
+                  <span class="remove-icon-readonly" title="មើលតែប៉ុណ្ណោះ">&times;</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-         <button type="button" class="btn-close" commandfor="invokerDrawer" command="close" aria-label="Close"></button>
+
+        <div class="summary-left">
+          <div>ទំនិញសរុប <strong class="text-dark">4</strong></div>
+          <div>
+            តម្លៃសរុប <span class="summary-total-amount">៤៨០០០រៀល</span>
+            <span class="text-success small fw-semibold ms-1">(≈ $12 USD)</span>
+          </div>
+        </div>
       </div>
 
-      <!-- Body -->
-      <div class="drawer-body">
-        <!-- Order Type -->
-        <div class="mb-3">
-          <label for="orderType" class="form-label fw-semibold text-secondary small mb-2">ប្រភេទនៃការកម្ម៉ង់</label>
-          <select id="orderType" class="form-select form-select-custom">
-            <option value="dine-in" selected>🍽️ ញ៉ាំនៅហាង (Dine-in)</option>
-            <option value="takeaway">🥡 ខ្ចប់យកទៅផ្ទះ (Takeaway)</option>
-            <option value="delivery">🛵 ដឹកជញ្ជូន (Delivery)</option>
-          </select>
-        </div>
+      <!-- Right Column: Payment Card -->
+      <div class="col-5">
+        <div class="payment-card">
+          <!-- Colored Header -->
+          <div class="payment-header">
+            <div>
+              <h5 class="fw-bold mb-0">ទូទាត់ប្រាក់</h5>
+              <small class="opacity-75">សូមពិនិត្យមុខម្ហូប និងជ្រើសរើសការទូទាត់</small>
+            </div>
+          </div>
 
-  
-        <div>
-         
-          <div class="food-item">
-            <div class="d-flex align-items-center gap-3">
-              <img src="https://images.unsplash.com/photo-1548943487-a2e4e43b4853?auto=format&fit=crop&w=200&q=80"
-                alt="សម្លម្ជូរគ្រឿងសាច់គោ" class="food-img" />
+          <div class="payment-body">
+            <!-- Order Type -->
+            <div class="mb-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+              <label for="orderType" class="form-label fw-bold text-dark small mb-0">ប្រភេទនៃការកម្ម៉ង់</label>
+              <select id="orderType" class="form-select form-select-custom w-auto">
+                <option value="dine-in" selected>🍽️ ញ៉ាំនៅហាង (Dine-in)</option>
+                <option value="takeaway">🥡 ខ្ចប់យកទៅផ្ទះ (Takeaway)</option>
+                <option value="delivery">🛵 ដឹកជញ្ជូន (Delivery)</option>
+              </select>
+            </div>
+            <form action="#" class="my-3">
+              <label for="exampleFormControlInput" class="form-label mb-2">លេខតុ/ទីតាំង</label>
+              <input type="text" class="form-control" id="exampleFormControlInput"
+                placeholder="តុលេខ១/ទួលគក​ ផ្លូវលេខ២៤​​​ ផ្ទះលេខ៣៨​" required>
+
+              <label for="exampleFormControlInput" class="form-label mb-2">លេខទូរសព្ទ</label>
+              <input type="number" class="form-control" id="exampleFormControlInput" placeholder="០៩៧​ ៩៩៩​ ៩៩៩​"
+                required>
+            </form>
+            <!-- Total Box -->
+            <div class="total-box">
               <div>
-                <div class="fw-bold text-dark">សម្លម្ជូរគ្រឿងសាច់គោ</div>
-                <div class="text-success fw-semibold small">៣០០០០រៀល</div>
+                <div class="fw-bold text-dark fs-6">តម្លៃសរុប :</div>
+                <small class="text-success fw-medium">រួមបញ្ចូលមុខម្ហូបទាំងអស់</small>
+              </div>
+              <div class="text-end">
+                <div class="fw-bold fs-4 text-dark">៤៨០០០រៀល</div>
+                <div class="small fw-semibold text-success">≈ $12 USD</div>
               </div>
             </div>
-            <div class="qty-static">
-              <span class="text-muted">-</span>
-              <span class="text-dark">១</span>
-              <span class="text-muted">+</span>
-            </div>
-          </div>
 
-          <!-- Item 2 -->
-          <div class="food-item">
-            <div class="d-flex align-items-center gap-3">
-              <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=200&q=80"
-                alt="ស្ងោរជ្រក់មាន់" class="food-img" />
-              <div>
-                <div class="fw-bold text-dark">ស្ងោរជ្រក់មាន់</div>
-                <div class="text-success fw-semibold small">២៤០០០រៀល</div>
+            <!-- Payment Method Switcher -->
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <span class="fw-bold text-dark">វិធីសាស្ត្រទូទាត់ប្រាក់ (Payment)</span>
+              <span class="badge bg-light text-secondary border rounded-pill px-3 py-1">ជ្រើសរើស ១</span>
+            </div>
+
+            <div class="row g-2 mb-3">
+              <!-- Cash Card -->
+              <div class="col-6">
+                <label for="payCash" class="pay-card">
+                  <span class="check-badge">✓</span>
+                  <div class="pay-icon-circle icon-cash">💵</div>
+                  <div class="fw-bold text-dark small">សាច់ប្រាក់ (Cash)</div>
+                  <div class="text-muted" style="font-size: 11px;">ទូទាត់ផ្ទាល់</div>
+                </label>
+              </div>
+
+              <!-- KHQR Card -->
+              <div class="col-6">
+                <label for="payKhqr" class="pay-card">
+                  <span class="check-badge">✓</span>
+                  <div class="pay-icon-circle icon-khqr">KHQR</div>
+                  <div class="fw-bold text-dark small">ស្កេន KHQR</div>
+                  <div class="text-muted" style="font-size: 11px;">ABA / ACLEDA / ធនាគារ</div>
+                </label>
               </div>
             </div>
-            <div class="qty-static">
-              <span class="text-muted">-</span>
-              <span class="text-dark">១</span>
-              <span class="text-muted">+</span>
-            </div>
-          </div>
-        </div>
 
-        <!-- Total Box (No Tax) -->
-        <div class="total-box">
-          <div>
-            <div class="fw-bold text-dark fs-6">តម្លៃសរុប :</div>
-            <small class="text-success fw-medium">រួមបញ្ចូលមុខម្ហូបទាំងអស់</small>
-          </div>
-          <div class="text-end">
-            <div class="fw-bold fs-4 text-dark">៥៤០០០រៀល</div>
-            <div class="small fw-semibold text-success">≈ $13.50 USD</div>
-          </div>
-        </div>
-
-        <!-- Payment Method Switcher -->
-        <div class="d-flex justify-content-between align-items-center mb-2">
-          <span class="fw-bold text-dark">វិធីសាស្ត្រទូទាត់ប្រាក់ (Payment)</span>
-          <span class="badge bg-light text-secondary border">ជ្រើសរើស ១</span>
-        </div>
-
-        <div class="row g-2 mb-3">
-          <!-- Cash Card -->
-          <div class="col-6">
-            <label for="payCash" class="pay-card">
-              <span class="check-badge">✓</span>
-              <div class="pay-icon-circle icon-cash">💵</div>
-              <div class="fw-bold text-dark small">សាច់ប្រាក់ (Cash)</div>
-              <div class="text-muted" style="font-size: 11px;">ទូទាត់ផ្ទាល់</div>
-            </label>
-          </div>
-
-          <!-- KHQR Card -->
-          <div class="col-6">
-            <label for="payKhqr" class="pay-card">
-              <span class="check-badge">✓</span>
-              <div class="pay-icon-circle icon-khqr">KHQR</div>
-              <div class="fw-bold text-dark small">ស្កេន KHQR</div>
-              <div class="text-muted" style="font-size: 11px;">ABA / ACLEDA / ធនាគារ</div>
-            </label>
-          </div>
-        </div>
-
-        <!-- Cash Input Section -->
-        <div id="cashSection" class="cash-box mb-2">
-          <label for="cashReceived" class="form-label fw-bold text-success small mb-2">
-            ប្រាក់ទទួលបានពីភ្ញៀវ (រៀល):
-          </label>
-          <div class="cash-input-group">
-            <input type="number" inputmode="numeric" id="cashReceived" placeholder="0" />
-            <span class="fw-bold text-secondary ms-2">រៀល</span>
-          </div>
-        </div>
-
-        <!-- Authentic KHQR Section -->
-        <div id="khqrSection" class="mb-2">
-          <div class="khqr-card">
-            <div class="khqr-header">
-              KHQR
-              <div class="khqr-corner"></div>
-            </div>
-            <div class="khqr-merchant-info">
-              <div class="small fw-semibold text-secondary">ភោជនីយដ្ឋាន ម្ហូបខ្មែរ</div>
-              <div class="d-flex align-items-baseline gap-2 mt-1">
-                <span class="fw-bold fs-3 text-dark">54,000</span>
-                <span class="fw-bold text-secondary small">KHR</span>
-              </div>
-            </div>
-            <div class="p-3 text-center bg-white">
-              <div class="qr-wrapper">
-                <img
-                  src="https://api.qrserver.com/v1/create-qr-code/?size=190x190&ecc=H&data=00020101021229370016abaakhppxxx@abaa011300012345678905204581253031165405540005802KH5914KHMER%20KITCHEN6010Phnom%20Penh6304ABCD"
-                  alt="Bakong KHQR Code" style="width: 175px; height: 175px;" />
-                <div class="qr-center-riel">
-                  <span>៛</span>
+            <!-- Cash Input Section -->
+            <form action="Payment" method="post">
+              <div id="cashSection" class="cash-box mb-3">
+                <label for="cashReceived" class="form-label fw-bold text-dark small mb-2">
+                  ប្រាក់ទទួលបានពីភ្ញៀវ (រៀល):
+                </label>
+                <div class="cash-input-group">
+                  <input type="number" inputmode="numeric" id="cashReceived" placeholder="0" required>
+                  <span class="fw-bold text-dark ms-2">រៀល</span>
                 </div>
               </div>
-              <div class="small text-muted mt-1">ស្កេនតាមកម្មវិធីធនាគារណាមួយដែលគាំទ្រ KHQR</div>
-            </div>
+
+              <!-- Authentic KHQR Section -->
+              <div id="khqrSection" class="mb-3">
+                <div class="khqr-card">
+                  <div class="khqr-header">
+                    KHQR
+                    <div class="khqr-corner"></div>
+                  </div>
+                  <div class="khqr-merchant-info">
+                    <div class="small fw-semibold text-secondary">រសជាតិខ្មែរ</div>
+                    <div class="d-flex align-items-baseline gap-2 mt-1">
+                      <span class="fw-bold fs-3 text-dark">48,000</span>
+                      <span class="fw-bold text-secondary small">KHR</span>
+                    </div>
+                  </div>
+                  <div class="p-3 text-center bg-white">
+                    <div class="qr-wrapper">
+                      <img
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=190x190&ecc=H&data=00020101021229370016abaakhppxxx@abaa011300012345678905204581253031165405400005802KH5914KHMER%20KITCHEN6010Phnom%20Penh6304ABCD"
+                        alt="Bakong KHQR Code" style="width: 170px; height: 170px;" />
+                      <div class="qr-center-riel">
+                        <span>៛</span>
+                      </div>
+                    </div>
+                    <div class="small text-muted mt-1">ស្កេនតាមកម្មវិធីធនាគារណាមួយដែលគាំទ្រ KHQR</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Confirm Pill Button -->
+              <label for="receiptToggle" class="btn-confirm">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="8" y1="13" x2="16" y2="13"></line>
+                  <line x1="8" y1="17" x2="13" y2="17"></line>
+                </svg>
+                <span>បញ្ជាក់ការទូទាត់ &amp; ចេញវិក្កយបត្រ</span>
+              </label>
+            </form>
           </div>
         </div>
-      </div>
-
-      <!-- Sticky Bottom Confirm Button -->
-      <div class="drawer-footer">
-        <label for="receiptToggle" class="btn-confirm">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-            <polyline points="14 2 14 8 20 8"></polyline>
-            <line x1="8" y1="13" x2="16" y2="13"></line>
-            <line x1="8" y1="17" x2="13" y2="17"></line>
-          </svg>
-          <span>បញ្ជាក់ការទូទាត់ &amp; ចេញវិក្កយបត្រ</span>
-        </label>
       </div>
     </div>
 
-    <!-- Centered Pure-CSS Receipt Overlay Modal -->
+
+    <!-- Pure-CSS Receipt Overlay Modal -->
     <div class="receipt-overlay">
       <div class="receipt-card">
         <div class="text-center">
@@ -187,7 +335,7 @@
               <polyline points="20 6 9 17 4 12"></polyline>
             </svg>
           </div>
-          <h4 class="fw-bold text-dark mb-1">ភោជនីយដ្ឋាន ម្ហូបខ្មែរ</h4>
+          <h4 class="fw-bold text-dark mb-1">រសជាតិខ្មែរ</h4>
           <div class="small text-secondary">វិក្កយបត្រទូទាត់ប្រាក់ (Receipt)</div>
         </div>
 
@@ -200,7 +348,7 @@
           </div>
           <div class="d-flex justify-content-between mb-2">
             <span class="text-secondary">កាលបរិច្ឆេទ:</span>
-            <span class="fw-medium text-secondary">Dec 13, 2026, 10:26 PM</span>
+            <span class="fw-medium text-secondary">Dec 15, 2026, 11:16 AM</span>
           </div>
           <div class="d-flex justify-content-between">
             <span class="text-secondary">ប្រភេទកម្ម៉ង់:</span>
@@ -213,11 +361,11 @@
         <div class="small">
           <div class="d-flex justify-content-between align-items-center mb-2">
             <span class="fw-medium text-dark">សម្លម្ជូរគ្រឿងសាច់គោ <span class="text-secondary">x1</span></span>
-            <span class="fw-bold text-dark">៣០០០០រៀល</span>
+            <span class="fw-bold text-dark">២០០០០រៀល</span>
           </div>
           <div class="d-flex justify-content-between align-items-center">
             <span class="fw-medium text-dark">ស្ងោរជ្រក់មាន់ <span class="text-secondary">x1</span></span>
-            <span class="fw-bold text-dark">២៤០០០រៀល</span>
+            <span class="fw-bold text-dark">២០០០០រៀល</span>
           </div>
         </div>
 
@@ -225,7 +373,7 @@
 
         <div class="d-flex justify-content-between align-items-center mb-2">
           <span class="fw-bold fs-5 text-dark">តម្លៃសរុប (Total):</span>
-          <span class="fw-bold fs-5 text-dark">៥៤០០០រៀល</span>
+          <span class="fw-bold fs-5 text-dark">៤០០០០រៀល</span>
         </div>
 
         <div class="d-flex justify-content-between align-items-center small mb-4">
@@ -252,6 +400,46 @@
     </div>
   </div>
 
+  <footer class="py-5" data-bs-theme="dark">
+    <hr>
+    <div class="container">
+      <div class="row">
+        <div class="col-3">
+          <div class="card border-0 bg-transparent">
+            <div class="card-title">រសជាតិខ្មែរ</div>
+            <div class="icon">
+              <i class="bi bi-facebook"></i>
+              <i class="bi bi-instagram"></i>
+              <i class="bi bi-twitter"></i>
+              <i class="bi bi-twitter-x"></i>
+            </div>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="card border-0 bg-transparent">
+            <div class="card-title">ទំព័រដើម</div>
+            <div class="card-title">បញ្ជីរមុខម្ហូប</div>
+            <div class="card-title">ការវាយតម្លៃ</div>
+            <div class="card-title">ទំនាក់ទំនង</div>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="card border-0 bg-transparent">
+            <div class="card-title">ទំនាក់ទំនងតាមរយៈ</div>
+            <div class="card-title">+11 111 111</div>
+            <div class="card-title">+22 222 222</div>
+            <div class="card-title">authentic_khmer_cuisine@g11.com</div>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="card border-0 bg-transparent">
+            <div class="card-title">ស្វែងរកយើង</div>
+            <div class="card-title">ផ្ទះលេខ៣៨​ ផ្លូវលេខ២៤​ ខណ្ឌទួលគោក​​ រាជធានីភ្នំពេញ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
 </body>
 
 </html>
