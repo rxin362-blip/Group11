@@ -161,7 +161,7 @@ html {
 }
 
 #story p {
-  color: #cbd5e1;
+  color: rgba(0, 0, 0, 0.621);
   margin-bottom: 12px;
 }
 
@@ -206,9 +206,17 @@ html {
   font-size: 13px;
 }
 
+.photo-inner .photo{
+  height: 400px;
+  object-fit: cover;
+    filter: blur(1px);
+
+}
+
+
 /* Stats */
 .stats {
-  background-color: #10b981;
+  background-color: #12323312;
   padding: 45px 0;
 }
 
