@@ -47,7 +47,7 @@ body {
   margin-bottom: 10px;
 }
 
-.login label {
+.login label{
   color: black !important;
 }
 .login .card {
@@ -111,6 +111,7 @@ body {
 }
 .forget .card{
   padding: 30px;
+  /* background-color: white; */
 
 }
 .forget .image{
