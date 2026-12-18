@@ -154,7 +154,7 @@ body {
   transition: border-color 0.2s ease;
 
 }
-.forget .input-group-custom input {
+.forget .input-group-custom input{
   background: transparent;
   border: none;
   color: #111827;
@@ -228,7 +228,14 @@ body {
 
 .card-info {
   padding: 50px 0;
+  background-color: #059669;
 
+}
+.bi-people-fill,
+.bi-clock,
+.bi-telephone-inbound,
+.bi-geo-alt{
+   color: #eab308;
 }
 
 .header-info {
@@ -237,6 +244,7 @@ body {
 
 .title-info {
   color: #e5e7eb;
+  font-size: 24px !important;
 }
 
 .sub-title {
