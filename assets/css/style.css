@@ -137,11 +137,9 @@ body {
 }
 .forget .change_password{
   text-align: start;
+  width: 100%;
 }
-.forget .change{
-  align-items: start;
-  width: 100% !important;
-}
+
 .forget .title{
   color: #eab308;
 }
