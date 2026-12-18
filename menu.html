@@ -22,7 +22,7 @@
 
 <body>
 
-    <nav class="navbar  lg:navbar-expand navbar-custom position-sticky">
+   <nav class="navbar  lg:navbar-expand navbar-custom sticky-top">
         <div class="container">
             <a class="navbar-brand" href="#">
                 <div class="d-flex flex-column">
@@ -49,26 +49,70 @@
                 <div class="drawer-body mb-2 md:mb-0">
                     <ul class="nav navbar-nav mx-auto">
                         <li class="nav-item">
-                            <a class="nav-link nav-link-custom " aria-current="page" href="home-page.html">ទំព័រដើម</a>
+                            <a class="nav-link nav-link-custom " aria-current="page"
+                                href="home-page.html">ទំព័រដើម</a>
                         </li>
 
                         <li class="nav-item dropdown">
-                            <a class="nav-link nav-link-custom active dropdown-toggle" href="menu.html"
-                                id="menuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                បញ្ជីមុខម្ហូប
+                            <a class="nav-link nav-link-custom ​​dropdown-toggle d-flex align-items-center justify-content-center gap-1​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​"​​​​
+                                href="#" id="menuToggle" role="button" data-bs-toggle="menu" aria-expanded="false">
+                                <span>បញ្ជីមុខម្ហូប</span>
                             </a>
-                            <ul class="dropdown-menu dropdown-custom shadow-lg text-center text-md-start"
-                                aria-labelledby="menuDropdown">
-                                <li><a class="dropdown-item" href="soup.html">ប្រភេទសម្លរ</a></li>
-                                <li><a class="dropdown-item" href="grilled.html">ប្រភេទចៀននិងបំពង</a></li>
-                                <li><a class="dropdown-item" href="burn.html">ប្រភេទអាំងនិងដុត</a></li>
-                                <li><a class="dropdown-item" href="dessert.html">ប្រភេទបង្អែម</a></li>
-                                <li><a class="dropdown-item" href="drink.html">ភេសជ្ជៈ</a></li>
-                            </ul>
+
+                            <div class="menu dropdown-menu dropdown-custom shadow-lg border-0 p-2"
+                                aria-labelledby="menuToggle">
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center justify-content-between fw-semibold bg-light mb-1 py-2"
+                                    href="menu.html">
+                                    <span><i class="bi bi-grid-fill me-2"></i>មើលមុខម្ហូបទាំងអស់</span>
+                                    <i class="bi bi-arrow-right-short fs-5"></i>
+                                </a>
+
+                                <hr class="dropdown-divider my-1 opacity-25">
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="soup.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cup-hot-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទសម្លរ</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="grilled.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-brightness-high-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទចៀននិងបំពង</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="burn.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-fire"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទអាំងនិងដុត</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="dessert.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cake2-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទបង្អែម</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="drink.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cup-straw"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ភេសជ្ជៈ</div>
+                                    </div>
+                                </a>
+                            </div>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link nav-link-custom" href="recommand.html">ការវាយតម្លៃ</a>
+                            <a class="nav-link nav-link-custom" href="feedback.html">ការវាយតម្លៃ</a>
                         </li>
 
                         <li class="nav-item">
@@ -81,16 +125,11 @@
                     </ul>
 
                     <div class="d-flex align-items-center justify-content-center gap-2 pb-3 pb-md-0">
-                        <button class="btn btn-top-action" type="button">
-                            <i class="bi bi-arrow-counterclockwise me-1"></i>
-                            <span>Status</span>
-                        </button>
 
-                        <button class="btn btn-cart position-relative" type="button">
+                        <a class="btn btn-cart position-relative" type="button" href="cart.html">
                             <i class="bi bi-bag-fill me-1"></i>
-                            <a href="cart.html" class="text-decoration-none">កញ្ចប់</a>
-                            <span class="cart-badge badge rounded-pill bg-danger ms-1">0</span>
-                        </button>
+                            <span>កញ្ចប់</span>
+                        </a>
 
                         <a href="profile.html" class="btn btn-profile" aria-label="Profile Settings">
                             <img class="btn-profile" src="assets/images/profile.jpg">
@@ -101,238 +140,344 @@
         </div>
     </nav>
 
-   
-    <section class="our-menu py-5">
+    <section class="our-menu py-5" id="cat-all">
     <div class="container">
         <div class="title text-center">បញ្ជីមុខម្ហូប</div>
-        <hr class="mx-auto">
-        <div class="row g-3 md:g-4">
-            <!-- soup -->
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/soup/សម្លរកកូរ.jpg" class="card-img" alt="សម្លកកូរ">
-                        <h5 class="mt-2 mb-0 card-title">សម្លកកូរ</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/soup/សម្លរទំពាំងត្រីឆ្អើរ.jpg" class="card-img" alt="សម្លរទំពាំងត្រីឆ្អើរ">
-                        <h5 class="mt-2 mb-0 card-title">សម្លរទំពាំងត្រីឆ្អើរ</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/soup/សម្លរប្រហើរ.jpg" class="card-img" alt="សម្លរប្រហើរ">
-                        <h5 class="mt-2 mb-0 card-title">សម្លរប្រហើរ</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/soup/សម្លរម្ជូរខ្ទិះគ្រឿងសមុទ្រ.jpg" class="card-img" alt="សម្លរម្ជូរខ្ទិះគ្រឿងសមុទ្រ">
-                        <h5 class="mt-2 mb-0 card-title">សម្លរម្ជូរខ្ទិះគ្រឿងសមុទ្រ</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/soup/សម្លរម្ជូរគ្រឿងសាច់គោ.jpg" class="card-img" alt="សម្លរម្ជូរគ្រឿងសាច់គោ">
-                        <h5 class="mt-2 mb-0 card-title">សម្លរម្ជូរគ្រឿងសាច់គោ</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/soup/ស្ងោរជ្រក់មាន់.jpg" class="card-img" alt="ស្ងោរជ្រក់មាន់">
-                        <h5 class="mt-2 mb-0 card-title">ស្ងោរជ្រក់មាន់</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
+
+        <div class="row g-3 md:g-4 align-items-start">
+            <!-- Sidebar -->
+            <div class="col-12 lg:col-3 sidebar-sticky">
+                <div class="sidebar-khmer p-3">
+                    <div class="sidebar-heading mb-3">ប្រភេទមុខម្ហូប</div>
+
+                    <ul class="nav flex-column sidebar-nav gap-1 mb-4">
+                        <li class="nav-item">
+                            <a class="nav-link sidebar-link active" href="#cat-all">
+                                <i class="bi bi-grid-fill me-2"></i>
+                                <span>ទាំងអស់</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link sidebar-link" href="#cat-soup">
+                                <i class="bi bi-cup-hot-fill me-2"></i>
+                                <span>ប្រភេទសម្លរ</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link sidebar-link" href="#cat-grilled">
+                                <i class="bi bi-fire me-2"></i>
+                                <span>ប្រភេទអាំងនិងដុត</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link sidebar-link" href="#cat-fried">
+                                <i class="bi bi-brightness-high-fill me-2"></i>
+                                <span>ប្រភេទចៀននិងបំពង</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link sidebar-link" href="#cat-dessert">
+                                <i class="bi bi-cake2-fill me-2"></i>
+                                <span>ប្រភេទបង្អែម</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link sidebar-link" href="#cat-drink">
+                                <i class="bi bi-cup-straw me-2"></i>
+                                <span>ភេសជ្ជៈ</span>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <!-- <div class="sidebar-divider mb-3"></div>
+
+                    <div class="sidebar-info mb-3">
+                        <div class="sidebar-label">ម៉ោងបើកលក់</div>
+                        <div class="sidebar-value">07:00 AM – 09:30 PM</div>
+                    </div> -->
+
+                    <a href="cart.html" class="btn btn-khmer w-100">
+                        <i class="bi bi-bag-fill me-1"></i>
+                        <span>មើលកន្ត្រកទំនិញ</span>
+                    </a>
                 </div>
             </div>
 
-            <!-- grilled -->
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/grilled/ត្រីដុត.jpg" class="card-img" alt="ត្រីដុត">
-                        <h5 class="mt-2 mb-0 card-title">ត្រីដុត</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/grilled/មាន់អាំង.jpg" class="card-img" alt="មាន់អាំង">
-                        <h5 class="mt-2 mb-0 card-title">មាន់អាំង</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/grilled/សាច់ជ្រូកអាំង.jpg" class="card-img" alt="សាច់ជ្រូកអាំង">
-                        <h5 class="mt-2 mb-0 card-title">សាច់ជ្រូកអាំង</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/grilled/មាន់អាំងទឹកឃ្មុំ.jpg" class="card-img" alt="មាន់អាំងទឹកឃ្មុំ">
-                        <h5 class="mt-2 mb-0 card-title">មាន់អាំងទឹកឃ្មុំ</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
+            <!-- Menu Cards Grouped by Category -->
+            <div class="col-12 lg:col-9">
+                <!-- Soup -->
+                <div class="category-group mb-5" id="cat-soup">
+                    <h2 class="category-heading mb-3">ប្រភេទសម្លរ</h2>
+                    <div class="row g-3 md:g-4">
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/soup/សម្លរកកូរ.jpg" class="card-img" alt="សម្លកកូរ">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">សម្លរកកូរ</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
 
-            <!-- fried -->
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/fried/ឆាខ្ញី.jpg" class="card-img" alt="ឆាខ្ញី">
-                        <h5 class="mt-2 mb-0 card-title">ឆាខ្ញី</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/fried/បង្គារបំពង.jpg" class="card-img" alt="បង្គារបំពង">
-                        <h5 class="mt-2 mb-0 card-title">បង្គារបំពង</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/fried/សាច់ក្រកចៀន.jpg" class="card-img" alt="សាច់ក្រកចៀន">
-                        <h5 class="mt-2 mb-0 card-title">សាច់ក្រកចៀន</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/fried/សាយ៉រ.jpg" class="card-img" alt="សាយ៉រ">
-                        <h5 class="mt-2 mb-0 card-title">សាយ៉រ</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/soup/សម្លរទំពាំងត្រីឆ្អើរ.jpg" class="card-img"
+                                    alt="សម្លរទំពាំងត្រីឆ្អើរ">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">សម្លរទំពាំងត្រីឆ្អើរ</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
 
-            <!-- dessert -->
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/dessert/1.jpg" class="card-img" alt="ការ៉េម">
-                        <h5 class="mt-2 mb-0 card-title">ការ៉េម</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/dessert/2.jpg" class="card-img" alt="ការ៉េម">
-                        <h5 class="mt-2 mb-0 card-title">ការ៉េម</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/dessert/3.jpg" class="card-img" alt="ការ៉េម">
-                        <h5 class="mt-2 mb-0 card-title">ការ៉េម</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/dessert/នំកូរ.jpg" class="card-img" alt="នំកូរ">
-                        <h5 class="mt-2 mb-0 card-title">នំកូរ</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/dessert/បបរសណ្តែកសៀង.jpg" class="card-img" alt="បបរសណ្តែក">
-                        <h5 class="mt-2 mb-0 card-title">បបរសណ្តែក</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:២០០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
-                    </div>
-                </div>
-            </div>
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/soup/សម្លរប្រហើរ.jpg" class="card-img" alt="សម្លរប្រហើរ">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">សម្លរប្រហើរ</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
 
-            <!-- drink -->
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/drink/coca cola.jpg" class="card-img" alt="កូកា កូឡា">
-                        <h5 class="mt-2 mb-0 card-title">កូកា​ កូឡា</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:៨០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/soup/សម្លរម្ជូរខ្ទិះគ្រឿងសមុទ្រ.jpg" class="card-img"
+                                    alt="សម្លរម្ជូរខ្ទិះគ្រឿងសមុទ្រ">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">សម្លរម្ជូរខ្ទិះគ្រឿងសមុទ្រ</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/soup/សម្លរម្ជូរគ្រឿងសាច់គោ.jpg" class="card-img"
+                                    alt="សម្លរម្ជូរគ្រឿងសាច់គោ">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">សម្លរម្ជូរគ្រឿងសាច់គោ</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/soup/ស្ងោរជ្រក់មាន់.jpg" class="card-img" alt="ស្ងោរជ្រក់មាន់">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">ស្ងោរជ្រក់មាន់</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/drink/orange juice.jpg" class="card-img" alt="ក្រូចច្របាច់">
-                        <h5 class="mt-2 mb-0 card-title">ក្រូចច្របាច់</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:៨០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+
+                <!-- Grilled -->
+                <div class="category-group mb-5" id="cat-grilled">
+                    <h2 class="category-heading mb-3">ប្រភេទអាំងនិងដុត</h2>
+                    <div class="row g-3 md:g-4">
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/grilled/ត្រីដុត.jpg" class="card-img" alt="ត្រីដុត">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">ត្រីដុត</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/grilled/មាន់អាំង.jpg" class="card-img" alt="មាន់អាំង">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">មាន់អាំង</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/grilled/សាច់ជ្រូកអាំង.jpg" class="card-img" alt="សាច់ជ្រូកអាំង">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">សាច់ជ្រូកអាំង</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/grilled/មាន់អាំងទឹកឃ្មុំ.jpg" class="card-img"
+                                    alt="មាន់អាំងទឹកឃ្មុំ">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">មាន់អាំងទឹកឃ្មុំ</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <div class="col-12 sm:col-6 md:col-4 lg:col-3">
-                <div class="card card-custom h-100">
-                    <div class="card-body d-flex flex-column">
-                        <img src="assets/images/drink/water.jpg" class="card-img" alt="ទឹក">
-                        <h5 class="mt-2 mb-0 card-title">ទឹក</h5>
-                        <small class="fg-3 mb-2">តម្លៃ:៤០០០រៀល</small>
-                        <a href="cart" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+
+                <!-- Fried -->
+                <div class="category-group mb-5" id="cat-fried">
+                    <h2 class="category-heading mb-3">ប្រភេទចៀននិងបំពង</h2>
+                    <div class="row g-3 md:g-4">
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/fried/ឆាខ្ញី.jpg" class="card-img" alt="ឆាខ្ញី">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">ឆាខ្ញី</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/fried/បង្គារបំពង.jpg" class="card-img" alt="បង្គារបំពង">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">បង្គារបំពង</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/fried/សាច់ក្រកចៀន.jpg" class="card-img" alt="សាច់ក្រកចៀន">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">សាច់ក្រកចៀន</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/fried/សាយ៉រ.jpg" class="card-img" alt="សាយ៉រ">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">សាយ៉រ</h5>
+                                    <small class="price-text mb-2">តម្លៃ:២០០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dessert -->
+                <div class="category-group mb-5" id="cat-dessert">
+                    <h2 class="category-heading mb-3">ប្រភេទបង្អែម</h2>
+                    <div class="row g-3 md:g-4">
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/dessert/1.jpg" class="card-img" alt="ការ៉េម">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">ការ៉េម</h5>
+                                    <small class="price-text mb-2">តម្លៃ:៨០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/dessert/2.jpg" class="card-img" alt="ការ៉េម">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">ការ៉េម</h5>
+                                    <small class="price-text mb-2">តម្លៃ:៨០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/dessert/3.jpg" class="card-img" alt="ការ៉េម">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">ការ៉េម</h5>
+                                    <small class="price-text mb-2">តម្លៃ:៨០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/dessert/នំកូរ.jpg" class="card-img" alt="នំកូរ">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">នំកូរ</h5>
+                                    <small class="price-text mb-2">តម្លៃ:៨០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/dessert/បបរសណ្តែកសៀង.jpg" class="card-img" alt="បបរសណ្តែក">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">បបរសណ្តែក</h5>
+                                    <small class="price-text mb-2">តម្លៃ:៨០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drink -->
+                <div class="category-group" id="cat-drink">
+                    <h2 class="category-heading mb-3">ភេសជ្ជៈ</h2>
+                    <div class="row g-3 md:g-4">
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/drink/coca cola.jpg" class="card-img" alt="កូកា កូឡា">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">កូកា កូឡា</h5>
+                                    <small class="price-text mb-2">តម្លៃ:៨០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/drink/orange juice.jpg" class="card-img" alt="ក្រូចច្របាច់">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">ក្រូចច្របាច់</h5>
+                                    <small class="price-text mb-2">តម្លៃ:៨០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 sm:col-6 md:col-4">
+                            <div class="card card-custom h-100" data-bs-toggle="dialog" data-bs-target="#soup1">
+                                <img src="assets/images/drink/water.jpg" class="card-img" alt="ទឹក">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="mt-2 mb-0 card-title">ទឹក</h5>
+                                    <small class="price-text mb-2">តម្លៃ:៤០០០រៀល</small>
+                                    <a href="cart.html" class="btn mt-auto">កន្ត្រកទំនិញ</a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -340,12 +485,13 @@
     </div>
 </section>
 
-    <footer class="py-5" data-bs-theme="light">
+
+    <footer class="py-5" data-bs-theme="dark">
         <hr>
         <div class="container">
             <div class="row">
                 <div class="col-3">
-                    <div class="card border-0">
+                    <div class="card border-0 bg-transparent">
                         <div class="card-title">រសជាតិខ្មែរ</div>
                         <div class="icon">
                             <i class="bi bi-facebook"></i>
@@ -356,7 +502,7 @@
                     </div>
                 </div>
                 <div class="col-3">
-                    <div class="card border-0">
+                    <div class="card border-0 bg-transparent">
                         <div class="card-title">ទំព័រដើម</div>
                         <div class="card-title">បញ្ជីរមុខម្ហូប</div>
                         <div class="card-title">ការវាយតម្លៃ</div>
@@ -364,7 +510,7 @@
                     </div>
                 </div>
                 <div class="col-3">
-                    <div class="card border-0">
+                    <div class="card border-0 bg-transparent">
                         <div class="card-title">ទំនាក់ទំនងតាមរយៈ</div>
                         <div class="card-title">+11 111 111</div>
                         <div class="card-title">+22 222 222</div>
@@ -372,7 +518,7 @@
                     </div>
                 </div>
                 <div class="col-3">
-                    <div class="card border-0">
+                    <div class="card border-0 bg-transparent">
                         <div class="card-title">ស្វែងរកយើង</div>
                         <div class="card-title">ផ្ទះលេខ៣៨​ ផ្លូវលេខ២៤​ ខណ្ឌទួលគោក​​ រាជធានីភ្នំពេញ</div>
                     </div>
@@ -380,6 +526,44 @@
             </div>
         </div>
     </footer>
+
+    <dialog class="dialog dialog-khmer border-0 rounded-3 p-0 shadow" id="soup1" aria-labelledby="exampleDialogLabel">
+        <div class="container-fluid p-0">
+            <div class="row g-0">
+                <div class="col-12 md:col-6">
+                    <img src="assets/images/soup/សម្លរកកូរ.jpg" alt="សម្លរកកូរ (Samlor Korko)"
+                        class="dialog-img w-100 h-100">
+                </div>
+
+                <div class="col-12 md:col-6 d-flex flex-column p-4">
+                    <div class="d-flex justify-content-between align-items-start gap-2 mb-3">
+                        <h2 class="h5 mb-0 dialog-title" id="exampleDialogLabel">សម្លកកូរ</h2>
+                        <button type="button" class="btn-close btn-close-white" onclick="this.closest('dialog').close()"
+                            aria-label="Close"></button>
+                    </div>
+
+                    <div class="mb-4 flex-grow-1">
+                        <p class="dialog-desc mb-3">
+                            សម្លកកូរ គឺជាមុខម្ហូបប្រពៃណីខ្មែរដ៏ពេញនិយម ដែលលេចធ្លោដោយសាររសជាតិឈ្ងុយគ្រឿងផ្សំ ប្រហុក
+                            អង្ករលីងបុកម៉ដ្ឋ និងបន្លែស្រស់ចម្រុះដូចជា ល្ហុងខ្ចី ខ្នុរខ្ចី ត្រប់ ល្ពៅ និងស្លឹកបាស
+                            ផ្សំជាមួយត្រី ឬសាច់ជ្រូក។
+                        </p>
+                        <div class="price-badge">តម្លៃ:២០០០០រៀល</div>
+                    </div>
+
+                    <div class="d-flex justify-content-end gap-2 mt-auto">
+                        <button type="button" class="btn btn-outline-gold" onclick="this.closest('dialog').close()">
+                            បិទ
+                        </button>
+                        <a href="cart.html" class="btn btn-khmer">
+                            កន្ត្រកទំនិញ
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
 
     <script type="module" src="assets/vendor/bootstrap/js/bootstrap.bundle.js"></script>
 </body>

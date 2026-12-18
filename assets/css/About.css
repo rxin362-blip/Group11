@@ -1,18 +1,9 @@
-/* Palette (taken from navbar-and-footer.css)
-   --teal:       #123233  navbar / surface
-   --ink:        #080c14  darkest background
-   --gold:       #fbbf24  accent / headings
-   --gold-btn:   #F99E23  buttons
-   --text:       #cbd5e1  body text
-   --muted:      #94a3b8  secondary text
-   --line:       #fbbf2440 borders
-*/
 
 body {
   font-family: 'Kantumruy Pro', 'Noto Sans', sans-serif;
-  background-color: #080c14;
+  /* background-color: #080c14; */
   color: #cbd5e1;
-  line-height: 1.8;
+  /* line-height: 1.8; */
 }
 
 html {
@@ -50,10 +41,59 @@ html {
 }
 
 /* Hero */
-.hero {
-  padding: 150px 0 90px;
+/* .hero {
+  padding: 100px 0 90px;
   background-color: #123233;
   border-bottom: 1px solid #fbbf2440;
+  background-image: url(/assets/images/soup/សម្លរកកូរ.jpg);
+  background-size: cover;
+  object-fit: cover;
+  background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-bottom: 2px solid #d4a853;
+  
+} */
+.hero {
+    position: relative;
+    min-height: 450px;
+    padding: 100px 0 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: -10px;
+
+    background-image: url("/assets/images/soup/សម្លរកកូរ.jpg");
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(5px);
+    z-index: -2;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: -1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
 }
 
 .badge-pill {
@@ -121,7 +161,7 @@ html {
 }
 
 #story p {
-  color: #cbd5e1;
+  color: rgba(0, 0, 0, 0.621);
   margin-bottom: 12px;
 }
 
@@ -166,9 +206,17 @@ html {
   font-size: 13px;
 }
 
+.photo-inner .photo{
+  height: 400px;
+  object-fit: cover;
+    filter: blur(1px);
+
+}
+
+
 /* Stats */
 .stats {
-  background-color: #10b981;
+  background-color:     #12323312;
   padding: 45px 0;
 }
 
@@ -274,7 +322,7 @@ html {
 }
 
 .member h6 {
-  color: #ffffff;
+  color: black;
 }
 
 .avatar {
@@ -293,7 +341,7 @@ html {
 }
 
 .member small {
-  color: #94a3b8;
+  color: black;
 }
 
 /* CTA */
