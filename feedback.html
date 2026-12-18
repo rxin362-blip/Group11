@@ -1,60 +1,362 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="light">
+<html lang="km" data-bs-theme="light">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Feedback</title>
+    <title>ការវាយតម្លៃ - រសជាតិខ្មែរ</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/yuphinh.css">
+    <link rel="stylesheet" href="assets/css/navbar-and-footer.css">
     <link rel="stylesheet" href="assets/css/feedback-style.css">
-    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.css">
 </head>
+
 <body>
-    
-    <div class="container py-5">
-    <div class="feedback-card mx-auto">
-        <div class="text-center mb-4">
-            <!-- <h2 class="brand">MenuMate</h2> -->
-            <h3>We Value Your Feedback</h3>
-            <p class="text">Help us improve your dining experience.</p>
-        </div>
 
-        <form>
-            <div class="mb-3">
-                <label for="fullName" class="form-label">Full Name</label>
-                <input type="text" id="fullName" class="form-control"
-                    placeholder="Enter your name">
-            </div>
+    <nav class="navbar lg:navbar-expand navbar-custom position-sticky">
+        <div class="container">
+            <a class="navbar-brand" href="home-page.html">
+                <div class="d-flex flex-column">
+                    <span class="brand-title">រសជាតិខ្មែរ</span>
+                    <span class="brand-subtitle">AUTHENTIC KHMER CUISINE</span>
+                </div>
+            </a>
 
-            <div class="mb-3">
-                <label for="category" class="form-label">Feedback Category</label>
-                <select id="category" class="form-select">
-                    <option selected disabled>Select category</option>
-                    <option>Website Experience</option>
-                    <option>Restaurant Service</option>
-                    <option>Food Ordering</option>
-                    <option>Payment</option>
-                    <option>Other</option>
-                </select>
-            </div>
-
-            <div class="mb-3">
-                <label for="subject" class="form-label">Topic</label>
-                <input type="text" id="subject" class="form-control"
-                    placeholder="What is your feedback about?">
-            </div>
-
-            <div class="mb-4">
-                <label for="feedback" class="form-label">Your Feedback</label>
-                <textarea id="feedback" class="form-control" rows="5"
-                    placeholder="Write your suggestions or complaints..."></textarea>
-            </div>
-
-            <button type="submit" class="btn submit-btn w-100">
-                Submit Feedback
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+                aria-controls="navbarDrawer" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
             </button>
-        </form>
-    </div>
-</div>
 
-    <script type="module" src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+            <dialog class="drawer drawer-end" tabindex="-1" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <a class="navbar-brand" href="#">
+                        <div class="d-flex flex-column">
+                            <span class="brand-title font-moul">រសជាតិខ្មែរ</span>
+                            <span class="brand-subtitle">AUTHENTIC KHMER CUISINE</span>
+                        </div>
+                    </a>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="nav navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="home-page.html">ទំព័រដើម</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link nav-link-custom dropdown-toggle" href="menu.html"
+                                id="menuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                បញ្ជីមុខម្ហូប
+                            </a>
+                            <ul class="dropdown-menu dropdown-custom shadow-lg text-center text-md-start"
+                                aria-labelledby="menuDropdown">
+                                <li><a class="dropdown-item" href="soup.html">ប្រភេទសម្លរ</a></li>
+                                <li><a class="dropdown-item" href="grilled.html">ប្រភេទចៀននិងបំពង</a></li>
+                                <li><a class="dropdown-item" href="burn.html">ប្រភេទអាំងនិងដុត</a></li>
+                                <li><a class="dropdown-item" href="dessert.html">ប្រភេទបង្អែម</a></li>
+                                <li><a class="dropdown-item" href="drink.html">ភេសជ្ជៈ</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom active" aria-current="page" href="recommand.html">ការវាយតម្លៃ</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="contact.html">ទំនាក់ទំនង</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="About.html">អំពីយើង</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center justify-content-center gap-2 pb-3 pb-md-0">
+                        <button class="btn btn-top-action" type="button">
+                            <i class="bi bi-arrow-counterclockwise me-1"></i>
+                            <span>Status</span>
+                        </button>
+
+                        <button class="btn btn-cart position-relative" type="button">
+                            <i class="bi bi-bag-fill me-1"></i>
+                            <a href="cart.html" class="text-decoration-none">កញ្ចប់</a>
+                            <span class="cart-badge badge rounded-pill bg-danger ms-1">0</span>
+                        </button>
+
+                        <a href="profile.html" class="btn btn-profile" aria-label="Profile Settings">
+                            <img class="btn-profile" src="assets/images/profile.jpg" alt="Profile">
+                        </a>
+                    </div>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
+    <section class="review-hero d-flex align-items-center">
+        <div class="container">
+            <h1 class="hero-title">អ្វីដែលអតិថិជនយើងនិយាយ</h1>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="home-page.html"><i class="bi bi-house-door-fill me-1"></i>ទំព័រដើម</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">ការវាយតម្លៃ</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <section class="review-section py-5">
+        <div class="container py-4">
+            <div class="row g-4">
+
+                <!-- Card 1: សម្លកកូរ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="review-card h-100">
+                        <img src="assets/images/soup/សម្លរកកូរ.jpg" alt="សម្លកកូរ" class="review-avatar">
+                        <div class="review-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <span class="dish-badge mb-2">សម្លកកូរ</span>
+                        <p class="review-text">
+                            សម្លកកូរនៅទីនេះឆ្ងាញ់ខ្លាំងណាស់ គ្រឿងទេសដិតល្អ ដាក់បន្លែស្រស់ៗ ដូចម្ហូបធ្វើនៅផ្ទះអញ្ចឹង។
+                        </p>
+                        <div class="review-author">
+                            <h5 class="mb-0">សុខ ដារ៉ា</h5>
+                            <small>អតិថិជនប្រចាំ</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: សម្លរម្ជូរខ្ទិះគ្រឿងសមុទ្រ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="review-card h-100">
+                        <img src="assets/images/soup/សម្លរម្ជូរខ្ទិះគ្រឿងសមុទ្រ.jpg" alt="សម្លរម្ជូរខ្ទិះគ្រឿងសមុទ្រ" class="review-avatar">
+                        <div class="review-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <span class="dish-badge mb-2">សម្លរម្ជូរខ្ទិះគ្រឿងសមុទ្រ</span>
+                        <p class="review-text">
+                            រសជាតិជូរផ្អែមឈ្ងុយខ្ទិះដូង គ្រឿងសមុទ្រស្រស់ៗល្អណាស់ ញ៉ាំជាមួយបាយក្តៅៗពិតជាត្រូវមាត់។
+                        </p>
+                        <div class="review-author">
+                            <h5 class="mb-0">ចាន់ នីតា</h5>
+                            <small>អ្នកចូលចិត្តម្ហូបខ្មែរ</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: មាន់អាំងទឹកឃ្មុំ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="review-card h-100">
+                        <img src="assets/images/grilled/មាន់អាំងទឹកឃ្មុំ.jpg" alt="មាន់អាំងទឹកឃ្មុំ" class="review-avatar">
+                        <div class="review-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <span class="dish-badge mb-2">មាន់អាំងទឹកឃ្មុំ</span>
+                        <p class="review-text">
+                            សាច់មាន់អាំងទន់ផ្អែមឈ្ងុយទឹកឃ្មុំ ស្បែកឡើងពណ៌ក្រហមឆ្អិនល្អ ទឹកជ្រលក់ក៏ឆ្ងាញ់ខ្លាំង!
+                        </p>
+                        <div class="review-author">
+                            <h5 class="mb-0">វណ្ណា រស្មី</h5>
+                            <small>បុគ្គលិកក្រុមហ៊ុន</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: ត្រីដុត -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="review-card h-100">
+                        <img src="assets/images/grilled/ត្រីដុត.jpg" alt="ត្រីដុត" class="review-avatar">
+                        <div class="review-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+                        <span class="dish-badge mb-2">ត្រីដុត</span>
+                        <p class="review-text">
+                            ត្រីដុតស្រស់ៗ សាច់ផ្អែម ដាក់បន្លែអន្លក់ច្រើនមុខ និងទឹកត្រីកោះកុងហិរឆ្ងាញ់អស់ទាស់។
+                        </p>
+                        <div class="review-author">
+                            <h5 class="mb-0">គឹម សេង</h5>
+                            <small>អតិថិជនទូទៅ</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: បង្គារបំពង -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="review-card h-100">
+                        <img src="assets/images/fried/បង្គារបំពង.jpg" alt="បង្គារបំពង" class="review-avatar">
+                        <div class="review-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <span class="dish-badge mb-2">បង្គារបំពង</span>
+                        <p class="review-text">
+                            បង្គារបំពងស្រួយឆ្ងាញ់ មិនសូវជាប់ប្រេងទេ។ ក្មេងៗនៅផ្ទះចូលចិត្តញ៉ាំមុខម្ហូបនេះខ្លាំងណាស់។
+                        </p>
+                        <div class="review-author">
+                            <h5 class="mb-0">ស្រី មុំ</h5>
+                            <small>អ្នកនិពន្ធមាតិកា</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6: ឆាខ្ញី -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="review-card h-100">
+                        <img src="assets/images/fried/ឆាខ្ញី.jpg" alt="ឆាខ្ញី" class="review-avatar">
+                        <div class="review-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star"></i>
+                        </div>
+                        <span class="dish-badge mb-2">ឆាខ្ញី</span>
+                        <p class="review-text">
+                            ឆាខ្ញីឈ្ងុយខ្ញីខ្ចី មានរសជាតិដើមខ្មែរពិតៗ តម្លៃសមរម្យ ២០០០០រៀល ធៀបនឹងបរិមាណច្រើន។
+                        </p>
+                        <div class="review-author">
+                            <h5 class="mb-0">រតនា វិសាល</h5>
+                            <small>វិស្វករ</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7: នំកូរ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="review-card h-100">
+                        <img src="assets/images/dessert/នំកូរ.jpg" alt="នំកូរ" class="review-avatar">
+                        <div class="review-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <span class="dish-badge mb-2">នំកូរ</span>
+                        <p class="review-text">
+                            បង្អែមនំកូរទន់ស្វិតល្អ ឈ្ងុយខ្ទិះដូង មិនផ្អែមជ្រុលទេ ញ៉ាំបន្ទាប់ពីបាយរួចពិតជាស្រួលមាត់។
+                        </p>
+                        <div class="review-author">
+                            <h5 class="mb-0">ពេជ្រ សុភា</h5>
+                            <small>អតិថិជនប្រចាំ</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8: បបរសណ្តែក -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="review-card h-100">
+                        <img src="assets/images/dessert/បបរសណ្តែកសៀង.jpg" alt="បបរសណ្តែក" class="review-avatar">
+                        <div class="review-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                        </div>
+                        <span class="dish-badge mb-2">បបរសណ្តែក</span>
+                        <p class="review-text">
+                            បបរសណ្តែកដាំឆ្អិនល្អ ខ្ទិះដូងឈ្ងុយប្រៃល្មម ញ៉ាំក្តៅៗពេលល្ងាចពិតជាឆ្ងាញ់ជាប់ចិត្ត។
+                        </p>
+                        <div class="review-author">
+                            <h5 class="mb-0">បូរី ចាន់ថន</h5>
+                            <small>គ្រូបង្រៀន</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 9: ក្រូចច្របាច់ -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="review-card h-100">
+                        <img src="assets/images/drink/orange juice.jpg" alt="ក្រូចច្របាច់" class="review-avatar">
+                        <div class="review-stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <span class="dish-badge mb-2">ក្រូចច្របាច់</span>
+                        <p class="review-text">
+                            ទឹកក្រូចច្របាច់ស្រស់ៗពិតៗ ត្រជាក់ស្រួលក តម្លៃត្រឹមតែ ៨០០០រៀលប៉ុណ្ណោះ ស័ក្តិសមបំផុត!
+                        </p>
+                        <div class="review-author">
+                            <h5 class="mb-0">លីដា រដ្ឋា</h5>
+                            <small>អតិថិជនទូទៅ</small>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5" data-bs-theme="light">
+        <hr>
+        <div class="container">
+            <div class="row">
+                <div class="col-3">
+                    <div class="card border-0">
+                        <div class="card-title">រសជាតិខ្មែរ</div>
+                        <div class="icon">
+                            <i class="bi bi-facebook"></i>
+                            <i class="bi bi-instagram"></i>
+                            <i class="bi bi-twitter"></i>
+                            <i class="bi bi-twitter-x"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card border-0">
+                        <div class="card-title">ទំព័រដើម</div>
+                        <div class="card-title">បញ្ជីរមុខម្ហូប</div>
+                        <div class="card-title">ការវាយតម្លៃ</div>
+                        <div class="card-title">ទំនាក់ទំនង</div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card border-0">
+                        <div class="card-title">ទំនាក់ទំនងតាមរយៈ</div>
+                        <div class="card-title">+11 111 111</div>
+                        <div class="card-title">+22 222 222</div>
+                        <div class="card-title">authentic_khmer_cuisine@g11.com</div>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="card border-0">
+                        <div class="card-title">ស្វែងរកយើង</div>
+                        <div class="card-title">ផ្ទះលេខ៣៨ ផ្លូវលេខ២៤ ខណ្ឌទួលគោក រាជធានីភ្នំពេញ</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="assets/vendor/bootstrap/js/bootstrap.bundle.js"></script>
 </body>
+
 </html>

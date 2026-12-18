@@ -1,65 +1,131 @@
 @import url('https://fonts.googleapis.com/css2?family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap');
 
-body { 
-    margin: 0;
-    background: #f7faf8;
-    font-family: Arial, Helvetica, sans-serif
+/* ===== Hero Banner ===== */
+.review-hero {
+    min-height: 280px;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+                url('../images/soup/សម្លរកកូរ.jpg') center/cover no-repeat;
+    color: #ffffff;
 }
 
-.feedback-card {
-    max-width: 650px;
-    background: #ffffff;
-    padding: 35px;
-    border-radius: 15px;
+.review-hero .hero-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
 }
 
-.brand {
-    color: #10b981;
-    font-weight: bold;
-    margin-bottom: 20px;
+
+/* ===== Review Card ===== */
+.review-card {
+    position: relative;
+    background-color: #fcece8;
+    padding: 55px 25px 25px 25px;
+    margin-top: 45px; 
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
 }
 
-.text {
-    font-size: 14px;
-    color: gray;
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
-.feedback-card h3 {
+/* រូបភាពមូលនៅជ្រុងលើខាងឆ្វេង */
+.review-avatar {
+    position: absolute;
+    top: -40px;
+    left: 25px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ផ្កាយវាយតម្លៃនៅខាងស្តាំ */
+.review-stars {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    color: #f59e0b;
+    font-size: 0.9rem;
+    display: flex;
+    gap: 3px;
+}
+
+.dish-badge {
+    display: inline-block;
+    align-self: flex-start;
+    background-color: #ffffff;
+    color: #078453;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.review-text {
+    color: #555555;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.review-author {
+    margin-top: auto;
+}
+
+.review-author h5 {
+    font-size: 1.65rem;
     font-weight: 700;
     color: #222222;
 }
 
-.form-label {
-    font-weight: 600;
-    color: #333333;
+.review-author small {
+    color: #777777;
+    font-size: 0.85rem;
 }
 
-.form-control,
-.form-select {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #e5e7eb;
-    border-radius: 8px;
+.review-hero .hero-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
 }
 
-.form-control:focus,
-.form-select:focus {
-    border: 2px solid #10b981;
-    box-shadow: none;
-    outline: none;
+.review-hero .breadcrumb-item a {
+    color: #078453;
+    text-decoration: none;
 }
 
-.submit-btn {
-    background-color: #10b981;
-    color: #ffffff;
-    padding: 12px;
-    border-radius: 8px;
-    font-weight: 600;
-    border: none;
+
+/* ===== Review Card ===== */
+.review-card {
+    position: relative;
+    background-color: #d4f3e7;
+    padding: 55px 25px 25px 25px;
+    margin-top: 45px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.submit-btn:hover {
-    background-color: #059669;
-    color: #ffffff;
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
+.review-avatar {
+    position: absolute;
+    top: -40px;
+    left: 25px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
