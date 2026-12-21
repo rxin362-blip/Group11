@@ -17,7 +17,16 @@ body {
   font-family: 'Kantumruy Pro', 'Noto Sans', sans-serif;
   background-color: var(--ink);
   color: var(--text);
-}a
+}
+.drawer-end {
+    background-color: #123233;
+}
+.btn-icon, .btn-close {
+    background-color: #f59e0b;
+}
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.18);
+}
 
 /* .font-moul { font-family: 'Moul', serif; font-weight: 400; } */
 .text-muted { color: var(--muted) !important; }
