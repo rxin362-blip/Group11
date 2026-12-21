@@ -154,7 +154,7 @@ body {
 
 .cx-card .form-control:focus,
 .cx-card .form-select:focus {
-  background-color: var(--ink);
+  background-color: rgba(0, 0, 0, 0.479);
   color: #ffffff;
   border-color: var(--gold);
   box-shadow: 0 0 0 0.2rem rgba(251, 191, 36, 0.2);
