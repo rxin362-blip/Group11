@@ -38,7 +38,7 @@ body {
 .nav-link-custom:hover,
 .nav-link-custom.active {
     color: #fbbf24;
-    text-shadow: 0 0 10px rgba(245, 166, 35, 0.3);
+    text-shadow: 0 0 10px #f5a6234d;
 }
 
 .nav-item.dropdown {
