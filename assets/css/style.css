@@ -226,7 +226,7 @@ body {
 
 .card-info {
   padding: 50px 0;
-  background-color: #059669;
+  background-color: #03543a;
 
 }
 .bi-people-fill,
@@ -312,7 +312,7 @@ footer .card {
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
 }
 
-/* View-only Qty Box */
+
 .qty-box-readonly {
   width: 54px;
   height: 38px;
@@ -327,7 +327,7 @@ footer .card {
   user-select: none;
 }
 
-/* View-only Remove Icon */
+
 .remove-icon-readonly {
   width: 24px;
   height: 24px;
