@@ -321,7 +321,6 @@ body {
     transform: scale(0.96);
 }
 
-/* Category Banner Sections */
 .soup,
 .drink,
 .grilled,
@@ -370,20 +369,10 @@ body {
 }
 
 .text {
-    font-size: clamp(32px, 5vw, 60px);
+    font-size: 70px;
     font-weight: 700;
     text-align: center;
     color: #f59e0b;
-}
-
-.sub-text {
-    padding: 20px 16px;
-    font-size: 15px;
-    color: #ffffff;
-    text-align: center;
-    max-width: 720px;
-    margin: 0 auto;
-    line-height: 1.75;
 }
 
 /* side bar */
@@ -440,26 +429,48 @@ body {
     border-bottom: 1px solid rgba(223, 177, 91, 0.24);
 }
 
-.sidebar-divider {
-    height: 1px;
-    background-color: rgba(223, 177, 91, 0.2);
+    /* Price filter styling aligned with your sidebar palette */
+.sidebar-khmer .form-check {
+    padding: 4px 8px 4px 28px;
+    border-radius: 6px;
+    transition: background-color 0.15s ease;
 }
 
-.sidebar-label {
-    font-size: 12px;
-    color: #cbbba6;
-    margin-bottom: 4px;
+.sidebar-khmer .form-check:hover {
+    background-color: rgba(223, 177, 91, 0.1);
 }
 
-.sidebar-value {
+.sidebar-khmer .form-check-label {
     font-size: 14px;
-    font-weight: 600;
     color: #f6efe4;
+    cursor: pointer;
 }
 
-.sidebar-sticky {
-    position: sticky;
-    top: 85px;
-    align-self: flex-start;
-    z-index: 1010;
+.sidebar-khmer .form-check-input {
+    background-color: transparent;
+    border-color: rgba(223, 177, 91, 0.55);
+    cursor: pointer;
+}
+
+.sidebar-khmer .form-check-input:checked {
+    background-color: #dfb15b;
+    border-color: #dfb15b;
+    box-shadow: none;
+}
+
+.sidebar-khmer .form-check-input:focus {
+    border-color: #dfb15b;
+    box-shadow: 0 0 0 3px rgba(223, 177, 91, 0.25);
+}
+
+.sidebar-khmer #resetPriceFilter {
+    color: #f6efe4;
+    border-color: rgba(223, 177, 91, 0.4);
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.sidebar-khmer #resetPriceFilter:hover {
+    background-color: rgba(223, 177, 91, 0.18);
+    border-color: #dfb15b;
+    color: #f6efe4;
 }
