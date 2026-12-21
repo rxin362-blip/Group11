@@ -4,11 +4,7 @@ html {
 
 body {
   font-family: 'Kantumruy Pro', sans-serif;
-  background: linear-gradient(135deg, #ecfdf5 0%, #f8fafc 50%, #fefce8 100%);
-  min-height: 100vh;
-  margin: 0;
-  padding: 40px 20px;
-  color: #1f2937;
+
 }
 
 
@@ -167,11 +163,6 @@ body {
 
 }
 
-.reservation .container {
-  width: 1200px;
-  margin: auto;
-
-}
 
 .reservation .text {
   text-align: center;
