@@ -17,8 +17,16 @@ body {
   font-family: 'Kantumruy Pro', 'Noto Sans', sans-serif;
   background-color: var(--ink);
   color: var(--text);
-  line-height: 1.8;
-}a
+}
+.drawer-end {
+    background-color: #123233;
+}
+.btn-icon, .btn-close {
+    background-color: #f59e0b;
+}
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.18);
+}
 
 /* .font-moul { font-family: 'Moul', serif; font-weight: 400; } */
 .text-muted { color: var(--muted) !important; }
@@ -48,10 +56,10 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  background-image: url("/assets/images/soup/សម្លរកកូរ.jpg");
+  background-image: url("https://i.pinimg.com/1200x/38/38/df/3838df8c6003450c76a176f9c99aaa44.jpg");
   background-size: cover;
   background-position: center;
-  filter: blur(5px);
+  filter: blur(15px);
   transform: scale(1.05);
   z-index: 0;
 }
@@ -123,6 +131,9 @@ body {
 }
 
 /* Form / map / social cards */
+.cx-section{
+  background-color: #e4e4e450;
+}
 .cx-card {
   background-color: var(--teal);
   border: 1px solid var(--line);
@@ -152,7 +163,7 @@ body {
 
 .cx-card .form-control:focus,
 .cx-card .form-select:focus {
-  background-color: var(--ink);
+  background-color: rgba(0, 0, 0, 0.479);
   color: #ffffff;
   border-color: var(--gold);
   box-shadow: 0 0 0 0.2rem rgba(251, 191, 36, 0.2);
