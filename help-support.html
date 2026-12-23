@@ -156,7 +156,12 @@
                             <a class="nav-link active" href="help-support.html"><i class="bi bi-question-circle"></i> ជំនួយ</a>
                         </nav>
                         <div class="bottom">
-                            <a class="nav-link" href="logout.html"><i class="bi bi-box-arrow-right"></i> ចាកចេញ</a>
+                            <button type="button"
+                                    class="nav-link w-100 text-start border-0 bg-transparent"
+                                    commandfor="slideDownDialog"
+                                    command="show-modal">
+                                <i class="bi bi-box-arrow-right"></i>ចាកចេញ
+                            </button>
                         </div>
                     </div>
                 </div>
@@ -207,6 +212,30 @@
             </div>
         </div>
     </section>
+
+    <dialog class="dialog dialog-slide-down" id="slideDownDialog" aria-labelledby="slideDownDialogLabel">
+        <div class="dialog-header">
+            <button type="button"
+                    class="btn-close"
+                    commandfor="slideDownDialog"
+                    command="close"
+                    aria-label="Close"></button>
+        </div>
+        <div class="dialog-body">
+            <span class="logout-icon-badge">
+                <i class="bi bi-box-arrow-right"></i>
+            </span>
+            <h2 class="dialog-title" id="slideDownDialogLabel">Logout Account</h2>
+            <p class="text-secondary">Are you sure you want to logout?</p>
+        </div>
+        <div class="dialog-footer">
+            <button type="button"
+                    class="btn-solid theme-secondary"
+                    commandfor="slideDownDialog"
+                    command="close">Cancel</button>
+            <a href="logout.html" class="btn-solid theme-primary">Logout</a>
+        </div>
+    </dialog>
 
     <script type="module" src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 

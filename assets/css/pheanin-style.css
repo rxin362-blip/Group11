@@ -53,6 +53,14 @@ i {
     padding-top: 15px
 }
 
+.bottom .nav-link{
+    color: #dc3545;
+}
+
+.bottom .nav-link:hover{
+    color: #dc3545;
+}
+
 .text {
     display: flex;
     justify-content: space-between;
@@ -275,11 +283,11 @@ dialog.dialog.dialog-slide-down {
     padding: 0;
     max-width: 440px;
     width: calc(100% - 2rem);
-    border: 1px solid rgba(0, 0, 0, 0.12);
+    border: 1px solid #0000001f;
     border-radius: 14px;
     background-color: #ffffff;
     color: #212529;
-    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.16);
+    box-shadow: 0 14px 36px #00000029;
     opacity: 0;
     transform: translateY(-48px);
     transition:
