@@ -429,7 +429,13 @@ body {
     border-bottom: 1px solid rgba(223, 177, 91, 0.24);
 }
 
-    /* Price filter styling aligned with your sidebar palette */
+.sidebar-khmer {
+    background-color: #123233;
+    position: sticky;
+    top: 24px;
+    overflow-y: auto;
+}
+
 .sidebar-khmer .form-check {
     padding: 4px 8px 4px 28px;
     border-radius: 6px;
