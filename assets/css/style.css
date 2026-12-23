@@ -4,11 +4,7 @@ html {
 
 body {
   font-family: 'Kantumruy Pro', sans-serif;
-  background: linear-gradient(135deg, #ecfdf5 0%, #f8fafc 50%, #fefce8 100%);
-  min-height: 100vh;
-  margin: 0;
-  padding: 40px 20px;
-  color: #1f2937;
+
 }
 
 
@@ -137,11 +133,9 @@ body {
 }
 .forget .change_password{
   text-align: start;
+  width: 100%;
 }
-.forget .change{
-  align-items: start;
-  width: 100% !important;
-}
+
 .forget .title{
   color: #eab308;
 }
@@ -154,7 +148,7 @@ body {
   transition: border-color 0.2s ease;
 
 }
-.forget .input-group-custom input {
+.forget .input-group-custom input{
   background: transparent;
   border: none;
   color: #111827;
@@ -169,11 +163,6 @@ body {
 
 }
 
-.reservation .container {
-  width: 1200px;
-  margin: auto;
-
-}
 
 .reservation .text {
   text-align: center;
@@ -228,7 +217,14 @@ body {
 
 .card-info {
   padding: 50px 0;
+  background-color: #03543a;
 
+}
+.bi-people-fill,
+.bi-clock,
+.bi-telephone-inbound,
+.bi-geo-alt{
+   color: #eab308;
 }
 
 .header-info {
@@ -237,6 +233,7 @@ body {
 
 .title-info {
   color: #e5e7eb;
+  font-size: 24px !important;
 }
 
 .sub-title {
@@ -306,7 +303,7 @@ footer .card {
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
 }
 
-/* View-only Qty Box */
+
 .qty-box-readonly {
   width: 54px;
   height: 38px;
@@ -321,7 +318,7 @@ footer .card {
   user-select: none;
 }
 
-/* View-only Remove Icon */
+
 .remove-icon-readonly {
   width: 24px;
   height: 24px;
