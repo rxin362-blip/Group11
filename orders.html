@@ -13,6 +13,124 @@
 
 <body>
 
+    <nav class="navbar  lg:navbar-expand navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <div class="d-flex flex-column">
+                    <span class="brand-title">រសជាតិខ្មែរ</span>
+                    <span class="brand-subtitle">AUTHENTIC KHMER CUISINE</span>
+                </div>
+            </a>
+
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
+                aria-controls="navbarDrawer" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+
+            <dialog class="drawer drawer-end" tabindex="-1" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <a class="navbar-brand" href="#">
+                        <div class="d-flex flex-column">
+                            <span class="brand-title font-moul">រសជាតិខ្មែរ</span>
+                            <span class="brand-subtitle">AUTHENTIC KHMER CUISINE</span>
+                        </div>
+                    </a>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="nav navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom active" aria-current="page"
+                                href="home-page.html">ទំព័រដើម</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link nav-link-custom dropdown-toggle d-flex align-items-center justify-content-center gap-1"
+                                href="#" id="menuToggle" role="button" data-bs-toggle="menu" aria-expanded="false">
+                                <span>បញ្ជីមុខម្ហូប</span>
+                            </a>
+
+                            <div class="menu dropdown-menu dropdown-custom shadow-lg border-0 p-2"
+                                aria-labelledby="menuToggle">
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center justify-content-between fw-semibold bg-light mb-1 py-2"
+                                    href="menu.html">
+                                    <span><i class="bi bi-grid-fill me-2"></i>មើលមុខម្ហូបទាំងអស់</span>
+                                    <i class="bi bi-arrow-right-short fs-5"></i>
+                                </a>
+
+                                <hr class="dropdown-divider my-1 opacity-25">
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="soup.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cup-hot-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទសម្លរ</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="grilled.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-brightness-high-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទចៀននិងបំពង</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="burn.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-fire"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទអាំងនិងដុត</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="dessert.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cake2-fill"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ប្រភេទបង្អែម</div>
+                                    </div>
+                                </a>
+
+                                <a class="menu-item dropdown-item rounded-2 d-flex align-items-center gap-3 py-2"
+                                    href="drink.html">
+                                    <div class="dropdown-icon-box"><i class="bi bi-cup-straw"></i></div>
+                                    <div class="text-start">
+                                        <div class="fw-semibold">ភេសជ្ជៈ</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="feedback.html">ការវាយតម្លៃ</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="contact.html">ទំនាក់ទំនង</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link nav-link-custom" href="About.html">អំពីយើង</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center justify-content-center gap-2 pb-3 pb-md-0">
+
+                        <a class="btn btn-cart position-relative" type="button" href="cart.html">
+                            <i class="bi bi-bag-fill me-1"></i>
+                            <span>កញ្ចប់</span>
+                        </a>
+
+                        <a href="profile.html" class="btn btn-profile" aria-label="Profile Settings">
+                            <img class="btn-profile" src="assets/images/profile.jpg">
+                        </a>
+                    </div>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
     <section class="profile p-5">
         <div class="container-fluid">
             <div class="row">
@@ -20,7 +138,7 @@
                     <div class="card-box">
                         <div class="nav-label">ACCOUNT MENU</div>
                         <div class="profile">
-                            <img class="img m-4" src="assets/images/pf.jpg" alt="">
+                            <img class="img m-4" src="assets/images/profile.jpg" alt="">
                             <div>
                                 <h3 class="fw-bold">Chann Sophea</h3>
                                 <div class="text">Customer account</div>
@@ -38,14 +156,19 @@
                             <a class="nav-link" href="help-support.html"><i class="bi bi-question-circle"></i> ជំនួយ</a>
                         </nav>
                         <div class="bottom">
-                            <a class="nav-link" href="logout.html"><i class="bi bi-box-arrow-right"></i> ចាកចេញ</a>
+                            <button type="button"
+                                    class="nav-link w-100 text-start border-0 bg-transparent"
+                                    commandfor="slideDownDialog"
+                                    command="show-modal">
+                                <i class="bi bi-box-arrow-right"></i>ចាកចេញ
+                            </button>
                         </div>
                     </div>
                 </div>
                 <div class="col-9">
                     <div class="text py-5">MenuMate / Account / My Orders</div>
                     <!-- <div class="user-chip"><span class="avatar">N</span> Welcome, Customer</div> -->
-                    <h1>My Orders</h1>
+                    <h1>ប្រវត្តិការបញ្ជាទិញ</h1>
                     <p class="subtitle">Check your recent and previous restaurant orders.</p>
 
                     <div class="card-box">
@@ -95,6 +218,30 @@
             </div>
         </div>
     </section>
+
+    <dialog class="dialog dialog-slide-down" id="slideDownDialog" aria-labelledby="slideDownDialogLabel">
+        <div class="dialog-header">
+            <button type="button"
+                    class="btn-close"
+                    commandfor="slideDownDialog"
+                    command="close"
+                    aria-label="Close"></button>
+        </div>
+        <div class="dialog-body">
+            <span class="logout-icon-badge">
+                <i class="bi bi-box-arrow-right"></i>
+            </span>
+            <h2 class="dialog-title" id="slideDownDialogLabel">Logout Account</h2>
+            <p class="text-secondary">Are you sure you want to logout?</p>
+        </div>
+        <div class="dialog-footer">
+            <button type="button"
+                    class="btn-solid theme-secondary"
+                    commandfor="slideDownDialog"
+                    command="close">Cancel</button>
+            <a href="logout.html" class="btn-solid theme-primary">Logout</a>
+        </div>
+    </dialog>
 
     <script type="module" src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 
